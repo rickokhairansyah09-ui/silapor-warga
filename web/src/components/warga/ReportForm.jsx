@@ -517,9 +517,9 @@ export default function ReportForm({
             {mlClassification && (
               <div className="flex flex-wrap items-center justify-between gap-2 bg-white px-3 py-2 rounded-lg border border-blue-100 text-[11px]">
                 <span className="text-slate-700">
-                  <strong>Naive Bayes ML:</strong> Terdeteksi kategori{' '}
+                  Saran Kategori:{' '}
                   <strong className="text-blue-700 uppercase">{mlClassification.predictedCategory}</strong>{' '}
-                  ({mlClassification.confidencePercent}% yakin) &bull; Prioritas: <strong>{mlClassification.suggestedPriority}</strong>
+                  &bull; Prioritas: <strong>{mlClassification.suggestedPriority}</strong>
                 </span>
                 {category !== mlClassification.predictedCategory && (
                   <button
@@ -527,7 +527,7 @@ export default function ReportForm({
                     onClick={() => setCategory(mlClassification.predictedCategory)}
                     className="px-2 py-0.5 bg-blue-600 text-white rounded font-bold cursor-pointer hover:bg-blue-700"
                   >
-                    Terapkan Kategori
+                    Terapkan
                   </button>
                 )}
               </div>
