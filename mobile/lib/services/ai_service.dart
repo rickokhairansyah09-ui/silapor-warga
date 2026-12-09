@@ -90,38 +90,49 @@ Input Warga:
 - Lokasi: ${address.isEmpty ? '(kosong)' : address}
 ''';
 
-    final uri = Uri.parse(
-      'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${Uri.encodeComponent(apiKey)}',
-    );
+    const candidateModels = [
+      'gemini-flash-latest',
+      'gemini-2.5-flash-lite',
+      'gemini-3-flash-preview',
+      'gemini-3.5-flash-lite',
+    ];
 
-    final response = await http.post(
-      uri,
-      headers: {'Content-Type': 'application/json'},
-      body: jsonEncode({
-        'contents': [
-          {
-            'parts': [
-              {'text': prompt}
-            ]
-          }
-        ],
-        'generationConfig': {
-          'temperature': 0.2,
-          'responseMimeType': 'application/json',
-        },
-      }),
-    );
-
-    if (response.statusCode != 200) {
-      throw Exception('Gemini API HTTP ${response.statusCode}');
+    http.Response? lastResponse;
+    for (final model in candidateModels) {
+      final uri = Uri.parse(
+        'https://generativelanguage.googleapis.com/v1beta/models/$model:generateContent?key=${Uri.encodeComponent(apiKey)}',
+      );
+      final response = await http.post(
+        uri,
+        headers: {'Content-Type': 'application/json'},
+        body: jsonEncode({
+          'contents': [
+            {
+              'parts': [
+                {'text': prompt}
+              ]
+            }
+          ],
+          'generationConfig': {
+            'temperature': 0.2,
+            'responseMimeType': 'application/json',
+          },
+        }),
+      );
+      lastResponse = response;
+      if (response.statusCode == 200) {
+        final payload = jsonDecode(response.body) as Map<String, dynamic>;
+        final rawText = payload['candidates']?[0]?['content']?['parts']?[0]?['text'] as String?;
+        if (rawText == null || rawText.isEmpty) {
+          throw Exception('Respons Gemini API kosong.');
+        }
+        return AiAnalysisResult.fromJson(jsonDecode(rawText) as Map<String, dynamic>);
+      }
+      if (response.statusCode != 404 && response.statusCode != 400) {
+        break;
+      }
     }
 
-    final payload = jsonDecode(response.body) as Map<String, dynamic>;
-    final rawText = payload['candidates']?[0]?['content']?['parts']?[0]?['text'] as String?;
-    if (rawText == null || rawText.isEmpty) {
-      throw Exception('Respons Gemini API kosong.');
-    }
-
-    return AiAnalysisResult.fromJson(jsonDecode(rawText) as Map<String, dynamic>);
+    throw Exception('Gemini API HTTP ${lastResponse?.statusCode ?? 0}');
   }
 }

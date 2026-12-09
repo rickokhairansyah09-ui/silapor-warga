@@ -1,9 +1,11 @@
 /**
  * Google Gemini AI API Integration for SiLapor Warga
- * Uses Gemini REST API (`gemini-2.5-flash` / `gemini-2.0-flash`) with optional runtime key config.
+ * Dynamically resolves an active Gemini Flash model for the user's API key
+ * so model deprecations (e.g. gemini-2.5-flash) never break live inference.
  */
 
 const GEMINI_KEY_STORAGE = 'silapor_gemini_api_key';
+let cachedWorkingModel = null;
 
 export function getGeminiApiKey() {
   const envKey = import.meta.env?.VITE_GEMINI_API_KEY || '';
@@ -16,6 +18,7 @@ export function getGeminiApiKey() {
 }
 
 export function saveGeminiApiKey(key) {
+  cachedWorkingModel = null;
   try {
     if (key && key.trim()) {
       localStorage.setItem(GEMINI_KEY_STORAGE, key.trim());
@@ -31,13 +34,38 @@ export function isGeminiConfigured() {
   return getGeminiApiKey().length > 10;
 }
 
-async function callGeminiJSON(prompt) {
-  const apiKey = getGeminiApiKey();
-  if (!apiKey) {
-    throw new Error('NO_API_KEY');
-  }
+async function discoverAvailableFlashModels(apiKey) {
+  try {
+    const res = await fetch(
+      `https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(apiKey)}`
+    );
+    if (!res.ok) return [];
+    const data = await res.json();
+    const models = (data.models || [])
+      .filter(
+        (m) =>
+          Array.isArray(m.supportedGenerationMethods) &&
+          m.supportedGenerationMethods.includes('generateContent') &&
+          typeof m.name === 'string' &&
+          m.name.includes('gemini') &&
+          !m.name.includes('embedding') &&
+          !m.name.includes('image') &&
+          !m.name.includes('tts') &&
+          !m.name.includes('robotics')
+      )
+      .map((m) => m.name.replace(/^models\//, ''));
 
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`;
+    // Prefer flash models first, newest versions first
+    const flashModels = models.filter((n) => n.includes('flash')).reverse();
+    const otherModels = models.filter((n) => !n.includes('flash')).reverse();
+    return [...flashModels, ...otherModels];
+  } catch {
+    return [];
+  }
+}
+
+async function generateWithModel(apiKey, modelName, prompt) {
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelName)}:generateContent?key=${encodeURIComponent(apiKey)}`;
   const response = await fetch(endpoint, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -52,7 +80,9 @@ async function callGeminiJSON(prompt) {
 
   if (!response.ok) {
     const errText = await response.text();
-    throw new Error(`Gemini API HTTP ${response.status}: ${errText.slice(0, 160)}`);
+    const err = new Error(`Gemini API HTTP ${response.status}: ${errText.slice(0, 180)}`);
+    err.status = response.status;
+    throw err;
   }
 
   const payload = await response.json();
@@ -61,7 +91,57 @@ async function callGeminiJSON(prompt) {
     throw new Error('Respons Gemini API kosong.');
   }
 
-  return JSON.parse(rawText);
+  // Strip optional markdown code fences if returned
+  const cleaned = rawText.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '').trim();
+  return { data: JSON.parse(cleaned), modelName };
+}
+
+async function callGeminiJSON(prompt) {
+  const apiKey = getGeminiApiKey();
+  if (!apiKey) {
+    throw new Error('NO_API_KEY');
+  }
+
+  const candidates = [];
+  if (cachedWorkingModel) candidates.push(cachedWorkingModel);
+  candidates.push('gemini-flash-latest', 'gemini-2.5-flash-lite', 'gemini-3-flash-preview', 'gemini-3.5-flash-lite');
+
+  const tried = new Set();
+  let lastError = null;
+
+  for (const model of candidates) {
+    if (tried.has(model)) continue;
+    tried.add(model);
+    try {
+      const result = await generateWithModel(apiKey, model, prompt);
+      cachedWorkingModel = model;
+      return result;
+    } catch (err) {
+      lastError = err;
+      if (err.status !== 404 && err.status !== 400) {
+        throw err;
+      }
+    }
+  }
+
+  // Dynamic fallback: query available models for this exact API key
+  const discovered = await discoverAvailableFlashModels(apiKey);
+  for (const model of discovered) {
+    if (tried.has(model)) continue;
+    tried.add(model);
+    try {
+      const result = await generateWithModel(apiKey, model, prompt);
+      cachedWorkingModel = model;
+      return result;
+    } catch (err) {
+      lastError = err;
+      if (err.status !== 404 && err.status !== 400) {
+        throw err;
+      }
+    }
+  }
+
+  throw lastError || new Error('Tidak ditemukan model Gemini yang aktif untuk API key ini.');
 }
 
 /**
@@ -85,10 +165,10 @@ Input Warga:
 - Deskripsi: ${description || '(kosong)'}
 - Lokasi: ${address || '(kosong)'}`;
 
-  const data = await callGeminiJSON(prompt);
+  const { data, modelName } = await callGeminiJSON(prompt);
   return {
     ...data,
-    source: 'Google Gemini 2.5 Flash API (Live)',
+    source: `Google Gemini API (${modelName} • Live)`,
     analyzedAt: new Date().toISOString(),
   };
 }
@@ -115,10 +195,10 @@ Data Laporan:
 - Alamat: ${report.location?.address}
 - Estimasi Regresi ML: ${mlPrediction?.displayText || 'belum dihitung'}`;
 
-  const data = await callGeminiJSON(prompt);
+  const { data, modelName } = await callGeminiJSON(prompt);
   return {
     ...data,
-    source: 'Google Gemini 2.5 Flash API (Live)',
+    source: `Google Gemini API (${modelName} • Live)`,
     generatedAt: new Date().toISOString(),
   };
 }
