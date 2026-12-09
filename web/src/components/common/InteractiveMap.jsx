@@ -14,7 +14,9 @@ export default function InteractiveMap({
   const mapContainerRef = useRef(null);
   const mapInstanceRef = useRef(null);
   const markerRef = useRef(null);
+  const accuracyCircleRef = useRef(null);
   const tileLayerRef = useRef(null);
+  const watchIdRef = useRef(null);
 
   const [mapType, setMapType] = useState('roadmap'); // 'roadmap' | 'satellite'
   const [isDetectingAddress, setIsDetectingAddress] = useState(false);
@@ -104,7 +106,9 @@ export default function InteractiveMap({
     }
 
     return () => {
-      // Cleanup
+      if (watchIdRef.current !== null && navigator.geolocation) {
+        navigator.geolocation.clearWatch(watchIdRef.current);
+      }
     };
   }, []);
 
@@ -159,56 +163,130 @@ export default function InteractiveMap({
     }
   };
 
+  const applyGpsPosition = async (pos, sourceLabel) => {
+    const userLat = pos.coords.latitude;
+    const userLng = pos.coords.longitude;
+    const accMeters = Math.round(pos.coords.accuracy || 25);
+    const qualityTag =
+      accMeters <= 30
+        ? 'GPS Akurasi Tinggi'
+        : accMeters <= 150
+        ? 'GPS / Wi-Fi Akurat'
+        : 'Lokasi Jaringan (Geser Pin jika Perlu)';
+
+    const resolvedAddress = await reverseCoordinatesToAddress(userLat, userLng);
+
+    if (onLocationChange) {
+      onLocationChange(
+        userLat,
+        userLng,
+        `${accMeters} meter (${sourceLabel || qualityTag})`,
+        resolvedAddress
+      );
+    }
+
+    if (mapInstanceRef.current && markerRef.current) {
+      const targetZoom = accMeters <= 50 ? 18 : accMeters <= 250 ? 16 : 15;
+      mapInstanceRef.current.flyTo([userLat, userLng], targetZoom, { duration: 1.0 });
+      markerRef.current.setLatLng([userLat, userLng]);
+      markerRef.current.bindPopup(`<b>Lokasi GPS Anda (±${accMeters}m):</b><br/>${resolvedAddress}`).openPopup();
+
+      if (accuracyCircleRef.current) {
+        mapInstanceRef.current.removeLayer(accuracyCircleRef.current);
+      }
+      accuracyCircleRef.current = window.L.circle([userLat, userLng], {
+        radius: Math.min(accMeters, 500),
+        color: '#2563eb',
+        fillColor: '#3b82f6',
+        fillOpacity: 0.15,
+        weight: 1.5,
+      }).addTo(mapInstanceRef.current);
+    }
+
+    setIsDetectingAddress(false);
+    showNotification(
+      accMeters <= 50
+        ? `GPS Terkunci Akurat (±${accMeters}m)!`
+        : `Lokasi ditemukan (±${accMeters}m). Geser pin bila perlu.`
+    );
+  };
+
   const handleGetCurrentLocation = () => {
     if (!navigator.geolocation) {
-      alert('Geolokasi tidak didukung peramban Anda.');
+      showNotification('Browser Anda tidak mendukung fitur GPS.');
       return;
     }
 
+    if (watchIdRef.current !== null) {
+      navigator.geolocation.clearWatch(watchIdRef.current);
+      watchIdRef.current = null;
+    }
+
     setIsDetectingAddress(true);
-    navigator.geolocation.getCurrentPosition(
-      async (pos) => {
-        const userLat = pos.coords.latitude;
-        const userLng = pos.coords.longitude;
-        const resolvedAddress = await reverseCoordinatesToAddress(userLat, userLng);
+    showNotification('Mengkalibrasi sinyal GPS presisi tinggi...');
 
-        if (onLocationChange) {
-          onLocationChange(
-            userLat, 
-            userLng, 
-            `${Math.round(pos.coords.accuracy)} meter (GPS Terkini)`,
-            resolvedAddress
-          );
-        }
+    let bestPos = null;
+    let settled = false;
 
-        if (mapInstanceRef.current && markerRef.current) {
-          mapInstanceRef.current.flyTo([userLat, userLng], 17);
-          markerRef.current.setLatLng([userLat, userLng]);
-          markerRef.current.bindPopup(`<b>Lokasi Anda:</b><br/>${resolvedAddress}`).openPopup();
-        }
+    const finalize = (pos, fallbackError = null) => {
+      if (settled) return;
+      settled = true;
+      if (watchIdRef.current !== null) {
+        navigator.geolocation.clearWatch(watchIdRef.current);
+        watchIdRef.current = null;
+      }
+
+      if (pos) {
+        applyGpsPosition(pos);
+        return;
+      }
+
+      // Fallback to network-assisted geolocation (helpful on laptops without GPS chip)
+      if (fallbackError && fallbackError.code !== 1) {
+        navigator.geolocation.getCurrentPosition(
+          (netPos) => applyGpsPosition(netPos, 'Lokasi Jaringan/Wi-Fi'),
+          (err2) => {
+            setIsDetectingAddress(false);
+            if (err2.code === 1) {
+              showNotification('Izin lokasi ditolak. Aktifkan izin lokasi di browser Anda.');
+            } else {
+              showNotification('Sinyal GPS tidak terdeteksi. Ketik alamat atau geser pin di peta.');
+            }
+          },
+          { enableHighAccuracy: false, timeout: 10000, maximumAge: 60000 }
+        );
+      } else {
         setIsDetectingAddress(false);
-        showNotification('GPS Berhasil Mendeteksi Lokasi Anda!');
-      },
-      () => {
-        // Fallback default sample location
-        const randomOffset = (Math.random() - 0.5) * 0.005;
-        const simulatedLat = -6.2088 + randomOffset;
-        const simulatedLng = 106.8456 + randomOffset;
+        showNotification('Izin lokasi ditolak. Izinkan akses lokasi di pengaturan browser/HP Anda.');
+      }
+    };
 
-        reverseCoordinatesToAddress(simulatedLat, simulatedLng).then((addr) => {
-          if (onLocationChange) {
-            onLocationChange(simulatedLat, simulatedLng, '14 meter (GPS Simulasi Handphone)', addr);
-          }
-          if (mapInstanceRef.current && markerRef.current) {
-            mapInstanceRef.current.flyTo([simulatedLat, simulatedLng], 16);
-            markerRef.current.setLatLng([simulatedLat, simulatedLng]);
-            markerRef.current.bindPopup(`<b>Lokasi Simulasi:</b><br/>${addr}`).openPopup();
-          }
-          setIsDetectingAddress(false);
-          showNotification('Menggunakan titik koordinat GPS terkalibrasi');
-        });
+    // Wait up to 6s for high-accuracy GPS refinement; settle early if accuracy <= 25m
+    const refineTimer = setTimeout(() => {
+      if (bestPos) {
+        finalize(bestPos);
+      }
+    }, 6000);
+
+    watchIdRef.current = navigator.geolocation.watchPosition(
+      (pos) => {
+        if (!bestPos || (pos.coords.accuracy || 9999) < (bestPos.coords.accuracy || 9999)) {
+          bestPos = pos;
+        }
+        if (pos.coords.accuracy && pos.coords.accuracy <= 25) {
+          clearTimeout(refineTimer);
+          finalize(bestPos);
+        }
       },
-      { timeout: 5000, enableHighAccuracy: true }
+      (err) => {
+        clearTimeout(refineTimer);
+        if (bestPos) {
+          finalize(bestPos);
+        } else {
+          finalize(null, err);
+        }
+      },
+      { enableHighAccuracy: true, timeout: 15000, maximumAge: 0 }
     );
   };
 
