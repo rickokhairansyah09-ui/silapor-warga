@@ -32,10 +32,10 @@ import {
 } from 'lucide-react';
 
 const SAMPLE_PHOTOS = [
-  { label: 'Jalan Rusak', url: 'https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?w=800&auto=format&fit=crop&q=80' },
-  { label: 'Sampah Liar', url: 'https://images.unsplash.com/photo-1605600659873-d808a13e4d2a?w=800&auto=format&fit=crop&q=80' },
-  { label: 'Lampu Mati', url: 'https://images.unsplash.com/photo-1509114397022-ed747cca3f65?w=800&auto=format&fit=crop&q=80' },
-  { label: 'Drainase Mampet', url: 'https://images.unsplash.com/photo-1544717305-2782549b5136?w=800&auto=format&fit=crop&q=80' },
+  { label: 'Jalan Rusak', url: '/samples/jalan-rusak.jpg' },
+  { label: 'Sampah Liar', url: '/samples/sampah-liar.jpg' },
+  { label: 'Lampu Mati', url: '/samples/lampu-mati.jpg' },
+  { label: 'Drainase Mampet', url: '/samples/drainase-mampet.jpg' },
 ];
 
 function compressImageWithCanvas(file, maxWidth = 1024, quality = 0.72) {
