@@ -102,13 +102,7 @@ export function predictResolutionHours({
 
   const estimatedHours = Math.round(Math.max(4, Math.min(72, raw)) * 10) / 10;
   const roundedHours = Math.round(estimatedHours);
-
-  let displayText = `~${roundedHours} jam`;
-  if (roundedHours >= 24) {
-    const days = Math.floor(roundedHours / 24);
-    const rem = roundedHours % 24;
-    displayText = rem > 0 ? `~${days} hari ${rem} jam (${roundedHours} jam)` : `~${days} hari (${roundedHours} jam)`;
-  }
+  const displayText = `~${roundedHours} jam`;
 
   return {
     algorithm: 'Multiple Linear Regression (OLS)',

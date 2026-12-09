@@ -827,16 +827,16 @@ export default function ReportForm({
           )}
         </div>
 
-        {/* Live ML Regression Duration Prediction Card */}
+        {/* Live ML Regression Duration Prediction Card (Simple & Clear) */}
         <div className="p-3.5 rounded-xl bg-blue-50 border border-blue-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
           <div className="flex items-center gap-2.5">
             <Clock className="w-5 h-5 text-blue-600 shrink-0" />
             <div>
               <p className="font-bold text-blue-950">
-                Estimasi Waktu Penyelesaian (ML Regresi Linier): {mlPrediction.displayText}
+                Estimasi Penanganan: {mlPrediction.displayText}
               </p>
               <p className="text-[11px] text-blue-800">
-                Dihitung otomatis dari kategori, tingkat urgensi, jarak ±{mlPrediction.featuresUsed.distanceKm} km, &amp; {mlPrediction.featuresUsed.workload} antrean dinas (R²={mlPrediction.r2Score}).
+                Jarak ke dinas terkait terdekat: <strong>±{mlPrediction.featuresUsed.distanceKm} km</strong>
               </p>
             </div>
           </div>
