@@ -3,17 +3,21 @@ import { createClient } from '@supabase/supabase-js';
 const SUPABASE_URL_KEY = 'silapor_supabase_url';
 const SUPABASE_ANON_KEY_STORAGE = 'silapor_supabase_anon_key';
 
+function normalizeSupabaseUrl(rawUrl = '') {
+  return rawUrl.trim().replace(/\/rest\/v1\/?$/i, '').replace(/\/+$/, '');
+}
+
 export function getSupabaseConfig() {
   const envUrl = import.meta.env?.VITE_SUPABASE_URL || '';
   const envKey = import.meta.env?.VITE_SUPABASE_ANON_KEY || '';
   if (envUrl && envKey && !envUrl.includes('YOUR_') && !envKey.includes('YOUR_')) {
-    return { url: envUrl.trim(), anonKey: envKey.trim(), source: 'env' };
+    return { url: normalizeSupabaseUrl(envUrl), anonKey: envKey.trim(), source: 'env' };
   }
   try {
     const savedUrl = (localStorage.getItem(SUPABASE_URL_KEY) || '').trim();
     const savedKey = (localStorage.getItem(SUPABASE_ANON_KEY_STORAGE) || '').trim();
     if (savedUrl && savedKey) {
-      return { url: savedUrl, anonKey: savedKey, source: 'local' };
+      return { url: normalizeSupabaseUrl(savedUrl), anonKey: savedKey, source: 'local' };
     }
   } catch {
     // ignore storage read error
