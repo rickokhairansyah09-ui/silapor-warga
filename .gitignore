@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.local
+.dart_tool/
+build/
+.idea/
+*.iml
+*.apk
+!.gitkeep
+__pycache__/
+*.pyc
