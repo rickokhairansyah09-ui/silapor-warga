@@ -62,13 +62,13 @@ TEMPLATES = {
     ],
 }
 
-# Ground-truth underlying physics + noise for realistic synthetic complaint history
+# Ground-truth underlying physics + noise for realistic Indonesian municipal response times (hours)
 CATEGORY_BASE_HOURS = {
-    'infrastruktur': 22.0,
-    'sampah': 9.0,
-    'penerangan': 12.0,
-    'drainase': 18.0,
-    'keamanan': 14.0,
+    'infrastruktur': 16.0,  # Jalan/aspal butuh alat & material (sekitar 12-30 jam)
+    'sampah': 4.0,          # Truk pengangkut sampah harian (sekitar 3-9 jam)
+    'penerangan': 2.5,      # Regu teknis listrik / PJU respon cepat (sekitar 2-6 jam)
+    'drainase': 6.0,        # Pembersihan/penyedotan saluran air (sekitar 4-12 jam)
+    'keamanan': 2.5,        # Patroli & penanganan ketertiban (sekitar 2-6 jam)
 }
 
 
@@ -113,19 +113,19 @@ def generate_dataset(n_samples=240):
         photo_count = random.randint(1, 3)
 
         # True duration relationship (hours)
-        # Higher priority -> slightly faster escalation (-2.1h per priority level above 1),
-        # higher workload -> +1.15h per active ticket, distance -> +0.95h per km, weekend -> +5.5h
+        # Higher priority -> faster escalation (-0.8h per priority level above 1),
+        # higher workload -> +0.45h per active ticket, distance -> +0.35h per km, weekend -> +1.8h
         base = CATEGORY_BASE_HOURS[cat]
         duration_hours = (
             base
-            - 2.1 * (prio_num - 1)
-            + 1.15 * workload
-            + 0.95 * distance_km
-            + 5.5 * is_weekend
-            - 0.8 * (photo_count - 1)
-            + random.gauss(0, 2.6)
+            - 0.8 * (prio_num - 1)
+            + 0.45 * workload
+            + 0.35 * distance_km
+            + 1.8 * is_weekend
+            - 0.25 * (photo_count - 1)
+            + random.gauss(0, 0.9)
         )
-        duration_hours = round(max(2.0, duration_hours), 2)
+        duration_hours = round(max(1.0, duration_hours), 2)
 
         rows.append({
             'id': f'HIST-{i + 1:04d}',

@@ -1,241 +1,241 @@
 id,category,priority_label,priority_num,workload,distance_km,is_weekend,photo_count,title,description,actual_duration_hours
-HIST-0099,drainase,Darurat,4,16,6.54,0,3,Tanggul sungai kecil retak rembes,Dinding penahan air drainase mulai retak saat debit air naik. rawan bahaya bagi anak-anak dan lansia,30.38
-HIST-0086,infrastruktur,Sedang,2,5,16.4,0,1,Trotoar retak dan paving lepas,Paving blok trotoar pecah berantakan membuat pejalan kaki tersandung. sudah dilaporkan sebelumnya ke RT,38.72
-HIST-0111,infrastruktur,Tinggi,3,10,17.87,0,3,Jalan berlubang dalam di dekat pertigaan,Aspal jalan ambles berlubang besar membahayakan pengendara motor dan mobil. tolong petugas dinas terkait cek lapangan,44.41
-HIST-0142,sampah,Tinggi,3,22,10.88,0,2,Tumpukan sampah liar di pinggir jalan,Sampah rumah tangga menumpuk bau busuk dan mengundang lalat di tepi jalan. akses jalan warga terganggu cukup lama,43.95
-HIST-0055,keamanan,Rendah,1,6,13.51,0,2,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. sudah dilaporkan sebelumnya ke RT,32.99
-HIST-0104,drainase,Rendah,1,25,9.04,0,3,Saluran air perlu pengerukan rutin,Endapan pasir mulai menumpuk di dasar selokan perumahan. sudah dilaporkan sebelumnya ke RT,54.86
-HIST-0008,penerangan,Rendah,1,21,12.54,1,2,Lampu jalan redup tertutup dahan,Cahaya lampu penerangan terhalang ranting pohon rimbun. tolong petugas dinas terkait cek lapangan,54.36
-HIST-0007,sampah,Darurat,4,22,5.17,0,3,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. akses jalan warga terganggu cukup lama,34.64
-HIST-0081,infrastruktur,Rendah,1,10,1.99,1,3,Jalan kampung retak ringan,Permukaan jalan paving bergelombang sedikit di depan balai warga. mohon segera ditindaklanjuti,39.61
-HIST-0076,infrastruktur,Rendah,1,24,9.88,0,1,Jembatan penyeberangan berkarat dan goyang,Besi pegangan jembatan mulai keropos dan lantai berlubang perlu perbaikan. tolong petugas dinas terkait cek lapangan,57.01
-HIST-0175,keamanan,Tinggi,3,17,10.2,0,2,Pagar pengaman sekolah rusak,Pagar besi pembatas jalan di depan sekolah patah membahayakan siswa. lokasi dekat sekolah dan permukiman,40.72
-HIST-0209,drainase,Tinggi,3,13,17.84,0,2,Penutup gorong-gorong hilang dan jebol,Lubang drainase terbuka lebar tanpa penutup besi membahayakan pejalan kaki. akses jalan warga terganggu cukup lama,42.33
-HIST-0201,infrastruktur,Darurat,4,8,2.97,1,2,Jalan berlubang dalam di dekat pertigaan,Aspal jalan ambles berlubang besar membahayakan pengendara motor dan mobil. akses jalan warga terganggu cukup lama,34.2
-HIST-0150,keamanan,Tinggi,3,21,1.82,0,3,Cermin cembung tikungan jalan pecah,Kaca pengawas persimpangan retak tidak terlihat dari arah berlawanan. warga sekitar sudah resah sejak kemarin,35.54
-HIST-0074,drainase,Tinggi,3,8,7.58,1,3,Selokan dangkal berbau tidak sedap,Aliran air got terhenti dan menimbulkan genangan hitam di depan ruko. rawan bahaya bagi anak-anak dan lansia,33.45
-HIST-0017,sampah,Tinggi,3,3,2.0,0,1,Kontainer sampah penuh tidak diangkut,Bak sampah TPS meluber ke badan jalan karena belum diangkut truk. mohon segera ditindaklanjuti,13.33
-HIST-0120,keamanan,Tinggi,3,16,2.53,1,3,Cermin cembung tikungan jalan pecah,Kaca pengawas persimpangan retak tidak terlihat dari arah berlawanan. mohon segera ditindaklanjuti,37.03
-HIST-0065,keamanan,Rendah,1,4,10.37,1,3,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. warga sekitar sudah resah sejak kemarin,32.25
-HIST-0072,sampah,Sedang,2,16,4.21,0,2,Sampah plastik menyumbat selokan taman,Banyak plastik dan botol bekas berserakan di area taman kota. mohon segera ditindaklanjuti,26.86
-HIST-0221,infrastruktur,Sedang,2,16,2.26,0,1,Trotoar retak dan paving lepas,Paving blok trotoar pecah berantakan membuat pejalan kaki tersandung. tolong petugas dinas terkait cek lapangan dekat area keamanan,47.45
-HIST-0160,keamanan,Sedang,2,11,14.73,0,3,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. kondisi makin parah saat sore hari,39.9
-HIST-0094,drainase,Tinggi,3,15,15.91,0,1,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. tolong petugas dinas terkait cek lapangan,42.52
-HIST-0193,penerangan,Tinggi,3,5,15.86,0,3,Lampu penerangan jalan umum mati total,Sepanjang jalan gelap gulita saat malam hari rawan kecelakaan dan kejahatan. rawan bahaya bagi anak-anak dan lansia,23.23
-HIST-0124,drainase,Darurat,4,21,10.95,1,2,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. rawan bahaya bagi anak-anak dan lansia,51.96
-HIST-0159,drainase,Tinggi,3,10,17.43,0,2,Genangan air setinggi betis setelah hujan,Air hujan tidak mengalir lancar ke sungai akibat sedimentasi parit. lokasi dekat sekolah dan permukiman,43.87
-HIST-0167,sampah,Tinggi,3,18,16.85,0,3,Kontainer sampah penuh tidak diangkut,Bak sampah TPS meluber ke badan jalan karena belum diangkut truk. kondisi makin parah saat sore hari dekat area keamanan,41.17
-HIST-0022,sampah,Sedang,2,14,3.83,1,2,Pembuangan limbah rumah tangga sembarangan,Warga membuang sampah sembarangan di lahan kosong dekat pasar. rawan bahaya bagi anak-anak dan lansia,26.03
-HIST-0141,infrastruktur,Sedang,2,22,7.92,0,2,Trotoar retak dan paving lepas,Paving blok trotoar pecah berantakan membuat pejalan kaki tersandung. mohon segera ditindaklanjuti,51.29
-HIST-0191,infrastruktur,Sedang,2,15,14.56,0,3,Aspal mengelupas di jalur utama,Lapisan aspal rusak sepanjang lima puluh meter dan berdebu. mohon segera ditindaklanjuti,50.1
-HIST-0121,infrastruktur,Sedang,2,24,12.69,0,3,Trotoar retak dan paving lepas,Paving blok trotoar pecah berantakan membuat pejalan kaki tersandung. sudah dilaporkan sebelumnya ke RT,57.88
-HIST-0092,sampah,Darurat,4,15,2.04,1,1,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. sudah dilaporkan sebelumnya ke RT,28.99
-HIST-0157,sampah,Sedang,2,20,1.42,0,2,Sampah plastik menyumbat selokan taman,Banyak plastik dan botol bekas berserakan di area taman kota. sudah dilaporkan sebelumnya ke RT,31.51
-HIST-0204,drainase,Darurat,4,21,12.27,0,1,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. kondisi makin parah saat sore hari,49.87
-HIST-0217,sampah,Sedang,2,16,6.6,0,3,Sampah plastik menyumbat selokan taman,Banyak plastik dan botol bekas berserakan di area taman kota. tolong petugas dinas terkait cek lapangan,29.78
-HIST-0010,keamanan,Tinggi,3,15,3.0,1,3,Bangunan liar menutup jarak pandang persimpangan,Lapak liar di sudut jalan membuat titik buta rawan tabrakan. rawan bahaya bagi anak-anak dan lansia,32.22
-HIST-0169,drainase,Tinggi,3,12,4.63,0,2,Genangan air setinggi betis setelah hujan,Air hujan tidak mengalir lancar ke sungai akibat sedimentasi parit. mohon segera ditindaklanjuti,31.56
-HIST-0219,drainase,Darurat,4,21,4.99,0,1,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. kondisi makin parah saat sore hari,41.56
-HIST-0052,sampah,Sedang,2,13,4.77,0,1,Pembuangan limbah rumah tangga sembarangan,Warga membuang sampah sembarangan di lahan kosong dekat pasar. tolong petugas dinas terkait cek lapangan,27.88
-HIST-0088,penerangan,Sedang,2,14,13.35,0,1,Lampu taman berkedip tidak stabil,Penerangan taman redup dan sering padam pada malam hari. rawan bahaya bagi anak-anak dan lansia,34.95
-HIST-0001,infrastruktur,Rendah,1,5,13.39,0,3,Jalan kampung retak ringan,Permukaan jalan paving bergelombang sedikit di depan balai warga. lokasi dekat sekolah dan permukiman dekat area drainase,41.2
-HIST-0178,penerangan,Darurat,4,2,5.64,1,1,Panel box PJU terbuka tanpa kunci,Kotak panel listrik lampu jalan terbuka saat hujan rawan korsleting. warga sekitar sudah resah sejak kemarin,19.74
-HIST-0224,drainase,Rendah,1,13,14.29,1,3,Penutup gorong-gorong hilang dan jebol,Lubang drainase terbuka lebar tanpa penutup besi membahayakan pejalan kaki. sudah dilaporkan sebelumnya ke RT,44.4
-HIST-0080,keamanan,Sedang,2,3,7.51,1,3,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. kondisi makin parah saat sore hari,26.7
-HIST-0079,drainase,Darurat,4,4,15.77,0,2,Tanggul sungai kecil retak rembes,Dinding penahan air drainase mulai retak saat debit air naik. kondisi makin parah saat sore hari,28.13
-HIST-0004,drainase,Tinggi,3,20,5.13,1,2,Genangan air setinggi betis setelah hujan,Air hujan tidak mengalir lancar ke sungai akibat sedimentasi parit. lokasi dekat sekolah dan permukiman,47.65
-HIST-0192,sampah,Rendah,1,19,1.79,0,3,Sisa ranting pohon menumpuk di trotoar,Bekas tebangan ranting belum dibersihkan petugas kebersihan. rawan bahaya bagi anak-anak dan lansia,30.31
-HIST-0050,keamanan,Tinggi,3,22,11.58,0,1,Bangunan liar menutup jarak pandang persimpangan,Lapak liar di sudut jalan membuat titik buta rawan tabrakan. warga sekitar sudah resah sejak kemarin,43.32
-HIST-0210,keamanan,Rendah,1,1,6.95,0,2,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. rawan bahaya bagi anak-anak dan lansia,19.23
-HIST-0059,drainase,Sedang,2,13,15.44,0,2,Selokan dangkal berbau tidak sedap,Aliran air got terhenti dan menimbulkan genangan hitam di depan ruko. rawan bahaya bagi anak-anak dan lansia dekat area penerangan,40.6
-HIST-0147,sampah,Sedang,2,3,8.14,1,2,Pembuangan limbah rumah tangga sembarangan,Warga membuang sampah sembarangan di lahan kosong dekat pasar. rawan bahaya bagi anak-anak dan lansia,20.1
-HIST-0130,keamanan,Sedang,2,3,6.14,1,1,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. rawan bahaya bagi anak-anak dan lansia,24.44
-HIST-0218,penerangan,Tinggi,3,12,17.21,0,2,Panel box PJU terbuka tanpa kunci,Kotak panel listrik lampu jalan terbuka saat hujan rawan korsleting. sudah dilaporkan sebelumnya ke RT,38.46
-HIST-0185,keamanan,Tinggi,3,20,3.19,0,2,Pagar pengaman sekolah rusak,Pagar besi pembatas jalan di depan sekolah patah membahayakan siswa. akses jalan warga terganggu cukup lama,31.97
-HIST-0023,penerangan,Sedang,2,2,12.28,0,1,Lampu taman berkedip tidak stabil,Penerangan taman redup dan sering padam pada malam hari. sudah dilaporkan sebelumnya ke RT,27.76
-HIST-0227,sampah,Darurat,4,19,12.3,1,3,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. warga sekitar sudah resah sejak kemarin dekat area drainase,43.56
-HIST-0067,sampah,Darurat,4,3,10.86,0,1,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. sudah dilaporkan sebelumnya ke RT,20.05
-HIST-0133,penerangan,Tinggi,3,9,7.05,1,2,Panel box PJU terbuka tanpa kunci,Kotak panel listrik lampu jalan terbuka saat hujan rawan korsleting. lokasi dekat sekolah dan permukiman,34.03
-HIST-0070,keamanan,Tinggi,3,25,8.96,0,3,Bangunan liar menutup jarak pandang persimpangan,Lapak liar di sudut jalan membuat titik buta rawan tabrakan. kondisi makin parah saat sore hari,42.78
-HIST-0068,penerangan,Tinggi,3,2,6.58,0,2,Panel box PJU terbuka tanpa kunci,Kotak panel listrik lampu jalan terbuka saat hujan rawan korsleting. lokasi dekat sekolah dan permukiman,18.22
-HIST-0087,sampah,Tinggi,3,19,16.62,0,2,Tumpukan sampah liar di pinggir jalan,Sampah rumah tangga menumpuk bau busuk dan mengundang lalat di tepi jalan. warga sekitar sudah resah sejak kemarin,40.12
-HIST-0187,sampah,Darurat,4,18,2.56,0,3,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. warga sekitar sudah resah sejak kemarin,16.01
-HIST-0239,drainase,Darurat,4,6,17.87,0,1,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. warga sekitar sudah resah sejak kemarin,35.32
-HIST-0114,drainase,Rendah,1,19,6.89,1,2,Saluran air perlu pengerukan rutin,Endapan pasir mulai menumpuk di dasar selokan perumahan. mohon segera ditindaklanjuti,47.04
-HIST-0145,keamanan,Rendah,1,2,8.13,0,1,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. akses jalan warga terganggu cukup lama,26.23
-HIST-0033,penerangan,Darurat,4,12,5.49,0,3,Kabel tiang listrik menjuntai rendah,Kabel lampu jalan terkelupas hampir menyentuh tanah sangat berbahaya. akses jalan warga terganggu cukup lama,22.09
-HIST-0044,drainase,Tinggi,3,6,10.66,0,1,Saluran air perlu pengerukan rutin,Endapan pasir mulai menumpuk di dasar selokan perumahan. akses jalan warga terganggu cukup lama,33.32
-HIST-0093,penerangan,Darurat,4,14,1.45,0,3,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. mohon segera ditindaklanjuti,21.72
-HIST-0229,drainase,Darurat,4,9,17.2,0,3,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. kondisi makin parah saat sore hari,34.97
-HIST-0102,sampah,Sedang,2,17,16.43,1,1,Sampah plastik menyumbat selokan taman,Banyak plastik dan botol bekas berserakan di area taman kota. lokasi dekat sekolah dan permukiman,52.36
-HIST-0030,keamanan,Rendah,1,14,12.0,0,2,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. tolong petugas dinas terkait cek lapangan,44.22
-HIST-0125,keamanan,Tinggi,3,25,10.2,0,1,Cermin cembung tikungan jalan pecah,Kaca pengawas persimpangan retak tidak terlihat dari arah berlawanan. warga sekitar sudah resah sejak kemarin,47.54
-HIST-0220,keamanan,Rendah,1,19,4.69,1,3,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. kondisi makin parah saat sore hari,42.38
-HIST-0020,keamanan,Sedang,2,1,1.74,0,1,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. akses jalan warga terganggu cukup lama dekat area sampah,15.29
-HIST-0038,penerangan,Tinggi,3,19,10.17,0,1,Lampu penerangan jalan umum mati total,Sepanjang jalan gelap gulita saat malam hari rawan kecelakaan dan kejahatan. warga sekitar sudah resah sejak kemarin,39.47
-HIST-0128,penerangan,Rendah,1,25,6.84,0,2,Lampu jalan redup tertutup dahan,Cahaya lampu penerangan terhalang ranting pohon rimbun. lokasi dekat sekolah dan permukiman,47.83
-HIST-0156,infrastruktur,Rendah,1,17,9.65,1,2,Jalan kampung retak ringan,Permukaan jalan paving bergelombang sedikit di depan balai warga. warga sekitar sudah resah sejak kemarin dekat area keamanan,55.3
-HIST-0203,penerangan,Darurat,4,3,17.04,0,1,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. rawan bahaya bagi anak-anak dan lansia,25.87
-HIST-0151,infrastruktur,Sedang,2,15,12.42,0,3,Aspal mengelupas di jalur utama,Lapisan aspal rusak sepanjang lima puluh meter dan berdebu. rawan bahaya bagi anak-anak dan lansia,44.95
-HIST-0140,keamanan,Tinggi,3,19,10.93,0,1,Pagar pengaman sekolah rusak,Pagar besi pembatas jalan di depan sekolah patah membahayakan siswa. kondisi makin parah saat sore hari,43.18
-HIST-0003,penerangan,Rendah,1,1,13.78,1,2,Lampu jalan redup tertutup dahan,Cahaya lampu penerangan terhalang ranting pohon rimbun. sudah dilaporkan sebelumnya ke RT,30.13
-HIST-0132,sampah,Darurat,4,14,6.43,0,2,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. tolong petugas dinas terkait cek lapangan,22.87
-HIST-0231,infrastruktur,Darurat,4,12,11.26,1,1,Jembatan penyeberangan berkarat dan goyang,Besi pegangan jembatan mulai keropos dan lantai berlubang perlu perbaikan. lokasi dekat sekolah dan permukiman,42.86
-HIST-0073,penerangan,Sedang,2,7,2.0,0,2,Lampu taman berkedip tidak stabil,Penerangan taman redup dan sering padam pada malam hari. kondisi makin parah saat sore hari,17.24
-HIST-0006,infrastruktur,Tinggi,3,8,15.66,0,2,Jalan berlubang dalam di dekat pertigaan,Aspal jalan ambles berlubang besar membahayakan pengendara motor dan mobil. tolong petugas dinas terkait cek lapangan,39.18
-HIST-0149,drainase,Darurat,4,24,17.27,0,1,Tanggul sungai kecil retak rembes,Dinding penahan air drainase mulai retak saat debit air naik. tolong petugas dinas terkait cek lapangan,55.83
-HIST-0171,infrastruktur,Sedang,2,1,4.98,0,3,Aspal mengelupas di jalur utama,Lapisan aspal rusak sepanjang lima puluh meter dan berdebu. rawan bahaya bagi anak-anak dan lansia,27.5
-HIST-0177,sampah,Tinggi,3,11,14.74,1,3,Tumpukan sampah liar di pinggir jalan,Sampah rumah tangga menumpuk bau busuk dan mengundang lalat di tepi jalan. akses jalan warga terganggu cukup lama,31.44
-HIST-0109,drainase,Rendah,1,10,12.36,1,2,Saluran air perlu pengerukan rutin,Endapan pasir mulai menumpuk di dasar selokan perumahan. mohon segera ditindaklanjuti,53.2
-HIST-0041,infrastruktur,Sedang,2,14,14.54,0,1,Aspal mengelupas di jalur utama,Lapisan aspal rusak sepanjang lima puluh meter dan berdebu. mohon segera ditindaklanjuti,49.33
-HIST-0211,infrastruktur,Tinggi,3,23,11.51,0,2,Pembatas jalan roboh tertabrak,Separator beton di tengah jalan miring menghalangi lalu lintas. kondisi makin parah saat sore hari,58.83
-HIST-0172,sampah,Rendah,1,4,1.34,0,3,Sisa ranting pohon menumpuk di trotoar,Bekas tebangan ranting belum dibersihkan petugas kebersihan. lokasi dekat sekolah dan permukiman,11.97
-HIST-0101,infrastruktur,Rendah,1,21,17.66,0,1,Jalan kampung retak ringan,Permukaan jalan paving bergelombang sedikit di depan balai warga. sudah dilaporkan sebelumnya ke RT,67.66
-HIST-0240,keamanan,Sedang,2,24,10.03,0,1,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. mohon segera ditindaklanjuti,47.2
-HIST-0179,drainase,Darurat,4,18,8.78,1,3,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. akses jalan warga terganggu cukup lama,45.52
-HIST-0047,sampah,Sedang,2,10,12.17,0,3,Sampah plastik menyumbat selokan taman,Banyak plastik dan botol bekas berserakan di area taman kota. lokasi dekat sekolah dan permukiman,27.98
-HIST-0034,drainase,Rendah,1,22,2.31,0,2,Saluran air perlu pengerukan rutin,Endapan pasir mulai menumpuk di dasar selokan perumahan. mohon segera ditindaklanjuti,41.27
-HIST-0237,sampah,Rendah,1,2,16.86,1,2,Sisa ranting pohon menumpuk di trotoar,Bekas tebangan ranting belum dibersihkan petugas kebersihan. akses jalan warga terganggu cukup lama,34.63
-HIST-0046,infrastruktur,Tinggi,3,3,17.11,0,3,Jalan berlubang dalam di dekat pertigaan,Aspal jalan ambles berlubang besar membahayakan pengendara motor dan mobil. sudah dilaporkan sebelumnya ke RT dekat area penerangan,34.91
-HIST-0084,drainase,Darurat,4,23,10.89,0,1,Tanggul sungai kecil retak rembes,Dinding penahan air drainase mulai retak saat debit air naik. lokasi dekat sekolah dan permukiman,49.44
-HIST-0168,penerangan,Darurat,4,14,2.1,0,2,Kabel tiang listrik menjuntai rendah,Kabel lampu jalan terkelupas hampir menyentuh tanah sangat berbahaya. kondisi makin parah saat sore hari,21.28
-HIST-0198,penerangan,Tinggi,3,21,17.24,0,3,Lampu jalan redup tertutup dahan,Cahaya lampu penerangan terhalang ranting pohon rimbun. sudah dilaporkan sebelumnya ke RT,48.51
-HIST-0131,infrastruktur,Darurat,4,10,8.44,0,1,Jembatan penyeberangan berkarat dan goyang,Besi pegangan jembatan mulai keropos dan lantai berlubang perlu perbaikan. akses jalan warga terganggu cukup lama,35.56
-HIST-0155,keamanan,Tinggi,3,5,17.26,0,2,Bangunan liar menutup jarak pandang persimpangan,Lapak liar di sudut jalan membuat titik buta rawan tabrakan. tolong petugas dinas terkait cek lapangan,32.23
-HIST-0146,infrastruktur,Tinggi,3,4,7.59,0,1,Pembatas jalan roboh tertabrak,Separator beton di tengah jalan miring menghalangi lalu lintas. sudah dilaporkan sebelumnya ke RT,27.02
-HIST-0042,sampah,Tinggi,3,8,3.99,0,2,Tumpukan sampah liar di pinggir jalan,Sampah rumah tangga menumpuk bau busuk dan mengundang lalat di tepi jalan. sudah dilaporkan sebelumnya ke RT,21.54
-HIST-0182,sampah,Tinggi,3,10,8.3,0,1,Kontainer sampah penuh tidak diangkut,Bak sampah TPS meluber ke badan jalan karena belum diangkut truk. kondisi makin parah saat sore hari,25.87
-HIST-0031,infrastruktur,Darurat,4,9,7.43,0,2,Jembatan penyeberangan berkarat dan goyang,Besi pegangan jembatan mulai keropos dan lantai berlubang perlu perbaikan. tolong petugas dinas terkait cek lapangan,26.54
-HIST-0051,infrastruktur,Rendah,1,2,4.78,0,1,Jalan kampung retak ringan,Permukaan jalan paving bergelombang sedikit di depan balai warga. kondisi makin parah saat sore hari,23.63
-HIST-0027,sampah,Rendah,1,10,7.9,0,3,Sisa ranting pohon menumpuk di trotoar,Bekas tebangan ranting belum dibersihkan petugas kebersihan. kondisi makin parah saat sore hari,24.83
-HIST-0091,infrastruktur,Sedang,2,11,12.23,0,2,Aspal mengelupas di jalur utama,Lapisan aspal rusak sepanjang lima puluh meter dan berdebu. lokasi dekat sekolah dan permukiman,40.78
-HIST-0189,drainase,Rendah,1,18,9.99,0,1,Saluran air perlu pengerukan rutin,Endapan pasir mulai menumpuk di dasar selokan perumahan. akses jalan warga terganggu cukup lama,46.78
-HIST-0090,keamanan,Tinggi,3,9,3.68,0,3,Cermin cembung tikungan jalan pecah,Kaca pengawas persimpangan retak tidak terlihat dari arah berlawanan. rawan bahaya bagi anak-anak dan lansia,18.98
-HIST-0032,sampah,Tinggi,3,4,1.78,1,2,Tumpukan sampah liar di pinggir jalan,Sampah rumah tangga menumpuk bau busuk dan mengundang lalat di tepi jalan. mohon segera ditindaklanjuti,17.38
-HIST-0226,infrastruktur,Sedang,2,11,3.34,0,2,Trotoar retak dan paving lepas,Paving blok trotoar pecah berantakan membuat pejalan kaki tersandung. rawan bahaya bagi anak-anak dan lansia,34.09
-HIST-0233,penerangan,Darurat,4,12,1.87,0,1,Kabel tiang listrik menjuntai rendah,Kabel lampu jalan terkelupas hampir menyentuh tanah sangat berbahaya. lokasi dekat sekolah dan permukiman,23.94
-HIST-0096,infrastruktur,Sedang,2,23,5.28,0,2,Trotoar retak dan paving lepas,Paving blok trotoar pecah berantakan membuat pejalan kaki tersandung. rawan bahaya bagi anak-anak dan lansia,50.88
-HIST-0214,drainase,Sedang,2,18,6.19,0,3,Selokan dangkal berbau tidak sedap,Aliran air got terhenti dan menimbulkan genangan hitam di depan ruko. mohon segera ditindaklanjuti,43.28
-HIST-0206,infrastruktur,Darurat,4,25,10.12,0,3,Jembatan penyeberangan berkarat dan goyang,Besi pegangan jembatan mulai keropos dan lantai berlubang perlu perbaikan. kondisi makin parah saat sore hari,53.52
-HIST-0025,keamanan,Sedang,2,4,1.39,0,1,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. rawan bahaya bagi anak-anak dan lansia,23.65
-HIST-0028,penerangan,Rendah,1,24,5.99,1,2,Kabel tiang listrik menjuntai rendah,Kabel lampu jalan terkelupas hampir menyentuh tanah sangat berbahaya. kondisi makin parah saat sore hari,47.44
-HIST-0002,sampah,Tinggi,3,1,10.32,0,3,Tumpukan sampah liar di pinggir jalan,Sampah rumah tangga menumpuk bau busuk dan mengundang lalat di tepi jalan. lokasi dekat sekolah dan permukiman,15.57
-HIST-0126,infrastruktur,Tinggi,3,5,9.95,0,1,Pembatas jalan roboh tertabrak,Separator beton di tengah jalan miring menghalangi lalu lintas. mohon segera ditindaklanjuti,34.3
-HIST-0200,keamanan,Tinggi,3,13,2.79,0,3,Bangunan liar menutup jarak pandang persimpangan,Lapak liar di sudut jalan membuat titik buta rawan tabrakan. akses jalan warga terganggu cukup lama,27.02
-HIST-0164,drainase,Tinggi,3,22,13.09,0,3,Tanggul sungai kecil retak rembes,Dinding penahan air drainase mulai retak saat debit air naik. warga sekitar sudah resah sejak kemarin,53.56
-HIST-0043,penerangan,Sedang,2,13,6.24,0,2,Lampu taman berkedip tidak stabil,Penerangan taman redup dan sering padam pada malam hari. tolong petugas dinas terkait cek lapangan,28.14
-HIST-0117,sampah,Darurat,4,12,2.08,0,2,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. sudah dilaporkan sebelumnya ke RT,14.89
-HIST-0112,sampah,Darurat,4,10,14.08,1,2,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. mohon segera ditindaklanjuti,32.48
-HIST-0054,drainase,Tinggi,3,20,6.05,0,2,Penutup gorong-gorong hilang dan jebol,Lubang drainase terbuka lebar tanpa penutup besi membahayakan pejalan kaki. rawan bahaya bagi anak-anak dan lansia,41.09
-HIST-0123,penerangan,Tinggi,3,18,16.28,0,1,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. tolong petugas dinas terkait cek lapangan,42.61
-HIST-0205,keamanan,Sedang,2,12,13.87,0,2,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. sudah dilaporkan sebelumnya ke RT,41.25
-HIST-0137,sampah,Sedang,2,8,14.63,0,3,Sampah plastik menyumbat selokan taman,Banyak plastik dan botol bekas berserakan di area taman kota. akses jalan warga terganggu cukup lama,25.58
-HIST-0019,drainase,Tinggi,3,22,11.87,0,3,Penutup gorong-gorong hilang dan jebol,Lubang drainase terbuka lebar tanpa penutup besi membahayakan pejalan kaki. tolong petugas dinas terkait cek lapangan,46.9
-HIST-0011,infrastruktur,Tinggi,3,19,7.49,1,1,Pembatas jalan roboh tertabrak,Separator beton di tengah jalan miring menghalangi lalu lintas. kondisi makin parah saat sore hari,51.13
-HIST-0162,sampah,Tinggi,3,4,9.38,0,3,Kontainer sampah penuh tidak diangkut,Bak sampah TPS meluber ke badan jalan karena belum diangkut truk. tolong petugas dinas terkait cek lapangan,20.43
-HIST-0069,drainase,Darurat,4,4,8.09,0,2,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. akses jalan warga terganggu cukup lama dekat area keamanan,22.45
-HIST-0014,drainase,Rendah,1,24,15.83,1,3,Genangan air setinggi betis setelah hujan,Air hujan tidak mengalir lancar ke sungai akibat sedimentasi parit. lokasi dekat sekolah dan permukiman,60.09
-HIST-0235,keamanan,Sedang,2,2,8.44,0,2,Keributan dan parkir liar menutup akses,Kendaraan parkir sembarangan di tikungan menghambat ambulans dan warga. lokasi dekat sekolah dan permukiman,18.36
-HIST-0024,drainase,Darurat,4,5,7.88,1,1,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. tolong petugas dinas terkait cek lapangan,32.0
-HIST-0095,keamanan,Tinggi,3,1,10.16,1,1,Bangunan liar menutup jarak pandang persimpangan,Lapak liar di sudut jalan membuat titik buta rawan tabrakan. tolong petugas dinas terkait cek lapangan,24.84
-HIST-0116,infrastruktur,Sedang,2,4,8.7,1,1,Aspal mengelupas di jalur utama,Lapisan aspal rusak sepanjang lima puluh meter dan berdebu. kondisi makin parah saat sore hari,43.11
-HIST-0021,infrastruktur,Sedang,2,9,12.21,1,1,Jalan berlubang dalam di dekat pertigaan,Aspal jalan ambles berlubang besar membahayakan pengendara motor dan mobil. mohon segera ditindaklanjuti,46.45
-HIST-0085,keamanan,Tinggi,3,22,4.58,1,3,Pagar pengaman sekolah rusak,Pagar besi pembatas jalan di depan sekolah patah membahayakan siswa. kondisi makin parah saat sore hari,39.39
-HIST-0222,sampah,Tinggi,3,16,8.86,1,2,Kontainer sampah penuh tidak diangkut,Bak sampah TPS meluber ke badan jalan karena belum diangkut truk. sudah dilaporkan sebelumnya ke RT,34.73
-HIST-0066,infrastruktur,Tinggi,3,4,10.63,0,3,Pembatas jalan roboh tertabrak,Separator beton di tengah jalan miring menghalangi lalu lintas. lokasi dekat sekolah dan permukiman,33.39
-HIST-0212,sampah,Sedang,2,6,9.67,0,2,Pembuangan limbah rumah tangga sembarangan,Warga membuang sampah sembarangan di lahan kosong dekat pasar. tolong petugas dinas terkait cek lapangan,21.25
-HIST-0100,keamanan,Tinggi,3,25,7.69,0,2,Cermin cembung tikungan jalan pecah,Kaca pengawas persimpangan retak tidak terlihat dari arah berlawanan. tolong petugas dinas terkait cek lapangan,49.27
-HIST-0035,keamanan,Tinggi,3,20,4.19,0,3,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. lokasi dekat sekolah dan permukiman,33.83
-HIST-0136,infrastruktur,Darurat,4,5,11.99,1,1,Jembatan penyeberangan berkarat dan goyang,Besi pegangan jembatan mulai keropos dan lantai berlubang perlu perbaikan. akses jalan warga terganggu cukup lama,39.02
-HIST-0176,infrastruktur,Darurat,4,3,6.53,0,3,Jembatan penyeberangan berkarat dan goyang,Besi pegangan jembatan mulai keropos dan lantai berlubang perlu perbaikan. kondisi makin parah saat sore hari,24.45
-HIST-0166,infrastruktur,Sedang,2,14,17.41,0,3,Aspal mengelupas di jalur utama,Lapisan aspal rusak sepanjang lima puluh meter dan berdebu. kondisi makin parah saat sore hari,48.49
-HIST-0184,drainase,Darurat,4,2,2.71,1,3,Genangan air setinggi betis setelah hujan,Air hujan tidak mengalir lancar ke sungai akibat sedimentasi parit. warga sekitar sudah resah sejak kemarin,22.16
-HIST-0144,drainase,Darurat,4,5,7.15,0,3,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. mohon segera ditindaklanjuti,20.5
-HIST-0202,sampah,Tinggi,3,7,13.85,0,3,Kontainer sampah penuh tidak diangkut,Bak sampah TPS meluber ke badan jalan karena belum diangkut truk. akses jalan warga terganggu cukup lama,22.37
-HIST-0119,drainase,Darurat,4,3,11.62,0,3,Tanggul sungai kecil retak rembes,Dinding penahan air drainase mulai retak saat debit air naik. akses jalan warga terganggu cukup lama,23.73
-HIST-0234,drainase,Tinggi,3,15,2.53,1,3,Penutup gorong-gorong hilang dan jebol,Lubang drainase terbuka lebar tanpa penutup besi membahayakan pejalan kaki. warga sekitar sudah resah sejak kemarin,32.41
-HIST-0163,penerangan,Rendah,1,20,2.79,0,1,Lampu jalan redup tertutup dahan,Cahaya lampu penerangan terhalang ranting pohon rimbun. mohon segera ditindaklanjuti,39.33
-HIST-0058,penerangan,Darurat,4,25,10.72,0,3,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. mohon segera ditindaklanjuti,44.82
-HIST-0223,penerangan,Sedang,2,3,11.92,1,3,Lampu taman berkedip tidak stabil,Penerangan taman redup dan sering padam pada malam hari. kondisi makin parah saat sore hari,27.55
-HIST-0122,sampah,Rendah,1,9,1.07,0,2,Sisa ranting pohon menumpuk di trotoar,Bekas tebangan ranting belum dibersihkan petugas kebersihan. lokasi dekat sekolah dan permukiman,18.06
-HIST-0138,penerangan,Tinggi,3,10,16.63,0,1,Lampu penerangan jalan umum mati total,Sepanjang jalan gelap gulita saat malam hari rawan kecelakaan dan kejahatan. kondisi makin parah saat sore hari dekat area drainase,32.66
-HIST-0048,penerangan,Darurat,4,20,10.46,0,1,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. sudah dilaporkan sebelumnya ke RT,39.94
-HIST-0097,sampah,Tinggi,3,20,9.39,0,1,Kontainer sampah penuh tidak diangkut,Bak sampah TPS meluber ke badan jalan karena belum diangkut truk. rawan bahaya bagi anak-anak dan lansia,35.97
-HIST-0183,penerangan,Tinggi,3,20,17.97,1,1,Panel box PJU terbuka tanpa kunci,Kotak panel listrik lampu jalan terbuka saat hujan rawan korsleting. rawan bahaya bagi anak-anak dan lansia,56.67
-HIST-0039,drainase,Tinggi,3,2,16.23,1,1,Genangan air setinggi betis setelah hujan,Air hujan tidak mengalir lancar ke sungai akibat sedimentasi parit. akses jalan warga terganggu cukup lama,35.81
-HIST-0105,keamanan,Sedang,2,8,13.57,0,1,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. tolong petugas dinas terkait cek lapangan,34.26
-HIST-0107,sampah,Sedang,2,14,10.4,0,1,Sampah plastik menyumbat selokan taman,Banyak plastik dan botol bekas berserakan di area taman kota. akses jalan warga terganggu cukup lama,34.5
-HIST-0195,keamanan,Tinggi,3,10,15.3,1,3,Pagar pengaman sekolah rusak,Pagar besi pembatas jalan di depan sekolah patah membahayakan siswa. tolong petugas dinas terkait cek lapangan,41.74
-HIST-0135,keamanan,Rendah,1,22,16.97,0,3,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. akses jalan warga terganggu cukup lama,55.85
-HIST-0098,penerangan,Darurat,4,1,5.45,0,3,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. akses jalan warga terganggu cukup lama,14.96
-HIST-0165,keamanan,Tinggi,3,16,16.32,1,3,Pagar pengaman sekolah rusak,Pagar besi pembatas jalan di depan sekolah patah membahayakan siswa. rawan bahaya bagi anak-anak dan lansia,54.7
-HIST-0238,penerangan,Darurat,4,15,15.72,0,2,Kabel tiang listrik menjuntai rendah,Kabel lampu jalan terkelupas hampir menyentuh tanah sangat berbahaya. sudah dilaporkan sebelumnya ke RT,37.61
-HIST-0213,penerangan,Darurat,4,11,7.83,0,1,Kabel tiang listrik menjuntai rendah,Kabel lampu jalan terkelupas hampir menyentuh tanah sangat berbahaya. tolong petugas dinas terkait cek lapangan dekat area infrastruktur,21.99
-HIST-0127,sampah,Darurat,4,8,10.8,1,2,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. mohon segera ditindaklanjuti,30.91
-HIST-0180,keamanan,Sedang,2,14,16.07,0,2,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. akses jalan warga terganggu cukup lama,44.74
-HIST-0110,keamanan,Tinggi,3,10,3.99,0,2,Pagar pengaman sekolah rusak,Pagar besi pembatas jalan di depan sekolah patah membahayakan siswa. sudah dilaporkan sebelumnya ke RT,21.69
-HIST-0174,drainase,Sedang,2,14,3.78,0,3,Selokan dangkal berbau tidak sedap,Aliran air got terhenti dan menimbulkan genangan hitam di depan ruko. mohon segera ditindaklanjuti,35.44
-HIST-0161,infrastruktur,Rendah,1,12,0.82,0,1,Jalan kampung retak ringan,Permukaan jalan paving bergelombang sedikit di depan balai warga. lokasi dekat sekolah dan permukiman,34.16
-HIST-0045,keamanan,Sedang,2,14,11.11,0,2,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. sudah dilaporkan sebelumnya ke RT,39.12
-HIST-0152,sampah,Darurat,4,21,5.8,1,1,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. akses jalan warga terganggu cukup lama,35.13
-HIST-0143,penerangan,Tinggi,3,1,4.08,0,1,Lampu penerangan jalan umum mati total,Sepanjang jalan gelap gulita saat malam hari rawan kecelakaan dan kejahatan. tolong petugas dinas terkait cek lapangan,13.02
-HIST-0016,infrastruktur,Tinggi,3,4,16.76,0,2,Pembatas jalan roboh tertabrak,Separator beton di tengah jalan miring menghalangi lalu lintas. mohon segera ditindaklanjuti,34.29
-HIST-0236,infrastruktur,Rendah,1,1,13.55,0,1,Jalan kampung retak ringan,Permukaan jalan paving bergelombang sedikit di depan balai warga. kondisi makin parah saat sore hari,34.72
-HIST-0077,sampah,Tinggi,3,19,17.59,0,2,Kontainer sampah penuh tidak diangkut,Bak sampah TPS meluber ke badan jalan karena belum diangkut truk. tolong petugas dinas terkait cek lapangan,47.44
-HIST-0106,infrastruktur,Tinggi,3,1,1.3,0,2,Jalan berlubang dalam di dekat pertigaan,Aspal jalan ambles berlubang besar membahayakan pengendara motor dan mobil. rawan bahaya bagi anak-anak dan lansia,15.34
-HIST-0057,sampah,Sedang,2,23,3.17,1,2,Sampah plastik menyumbat selokan taman,Banyak plastik dan botol bekas berserakan di area taman kota. lokasi dekat sekolah dan permukiman,38.34
-HIST-0134,drainase,Darurat,4,5,10.24,0,3,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. sudah dilaporkan sebelumnya ke RT,27.59
-HIST-0228,penerangan,Darurat,4,6,17.68,0,1,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. akses jalan warga terganggu cukup lama,25.04
-HIST-0037,sampah,Tinggi,3,9,3.33,0,3,Tumpukan sampah liar di pinggir jalan,Sampah rumah tangga menumpuk bau busuk dan mengundang lalat di tepi jalan. akses jalan warga terganggu cukup lama,16.39
-HIST-0078,penerangan,Sedang,2,23,9.85,1,1,Lampu taman berkedip tidak stabil,Penerangan taman redup dan sering padam pada malam hari. tolong petugas dinas terkait cek lapangan,50.61
-HIST-0061,infrastruktur,Sedang,2,20,9.85,0,3,Aspal mengelupas di jalur utama,Lapisan aspal rusak sepanjang lima puluh meter dan berdebu. warga sekitar sudah resah sejak kemarin,50.1
-HIST-0083,penerangan,Sedang,2,25,4.14,1,3,Lampu taman berkedip tidak stabil,Penerangan taman redup dan sering padam pada malam hari. mohon segera ditindaklanjuti,48.16
-HIST-0215,keamanan,Sedang,2,18,6.49,0,3,Keributan dan parkir liar menutup akses,Kendaraan parkir sembarangan di tikungan menghambat ambulans dan warga. akses jalan warga terganggu cukup lama,35.19
-HIST-0216,infrastruktur,Darurat,4,18,5.72,0,2,Jembatan penyeberangan berkarat dan goyang,Besi pegangan jembatan mulai keropos dan lantai berlubang perlu perbaikan. rawan bahaya bagi anak-anak dan lansia,36.78
-HIST-0232,sampah,Sedang,2,16,13.75,0,1,Pembuangan limbah rumah tangga sembarangan,Warga membuang sampah sembarangan di lahan kosong dekat pasar. akses jalan warga terganggu cukup lama,38.75
-HIST-0082,sampah,Sedang,2,15,5.7,0,2,Pembuangan limbah rumah tangga sembarangan,Warga membuang sampah sembarangan di lahan kosong dekat pasar. tolong petugas dinas terkait cek lapangan,25.23
-HIST-0148,penerangan,Darurat,4,25,3.44,0,1,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. kondisi makin parah saat sore hari,36.04
-HIST-0188,penerangan,Rendah,1,15,3.52,0,1,Lampu taman berkedip tidak stabil,Penerangan taman redup dan sering padam pada malam hari. rawan bahaya bagi anak-anak dan lansia,35.48
-HIST-0207,sampah,Tinggi,3,11,10.26,0,1,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. lokasi dekat sekolah dan permukiman,28.17
-HIST-0075,keamanan,Rendah,1,14,17.94,0,2,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. akses jalan warga terganggu cukup lama,45.74
-HIST-0129,drainase,Tinggi,3,15,11.76,1,2,Tanggul sungai kecil retak rembes,Dinding penahan air drainase mulai retak saat debit air naik. tolong petugas dinas terkait cek lapangan,48.5
-HIST-0036,infrastruktur,Sedang,2,3,11.6,0,1,Aspal mengelupas di jalur utama,Lapisan aspal rusak sepanjang lima puluh meter dan berdebu. kondisi makin parah saat sore hari,32.85
-HIST-0015,keamanan,Tinggi,3,21,9.38,1,2,Cermin cembung tikungan jalan pecah,Kaca pengawas persimpangan retak tidak terlihat dari arah berlawanan. lokasi dekat sekolah dan permukiman,47.82
-HIST-0199,drainase,Sedang,2,6,8.19,0,1,Selokan dangkal berbau tidak sedap,Aliran air got terhenti dan menimbulkan genangan hitam di depan ruko. kondisi makin parah saat sore hari,29.8
-HIST-0194,drainase,Tinggi,3,4,9.57,0,1,Penutup gorong-gorong hilang dan jebol,Lubang drainase terbuka lebar tanpa penutup besi membahayakan pejalan kaki. sudah dilaporkan sebelumnya ke RT,25.16
-HIST-0056,infrastruktur,Darurat,4,3,12.99,1,2,Jembatan penyeberangan berkarat dan goyang,Besi pegangan jembatan mulai keropos dan lantai berlubang perlu perbaikan. rawan bahaya bagi anak-anak dan lansia,31.21
-HIST-0139,drainase,Tinggi,3,1,2.11,0,2,Penutup gorong-gorong hilang dan jebol,Lubang drainase terbuka lebar tanpa penutup besi membahayakan pejalan kaki. sudah dilaporkan sebelumnya ke RT,14.08
-HIST-0060,keamanan,Rendah,1,16,1.01,0,3,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. tolong petugas dinas terkait cek lapangan,30.75
-HIST-0113,penerangan,Darurat,4,24,13.93,0,1,Kabel tiang listrik menjuntai rendah,Kabel lampu jalan terkelupas hampir menyentuh tanah sangat berbahaya. tolong petugas dinas terkait cek lapangan,42.64
-HIST-0103,penerangan,Darurat,4,9,6.42,0,3,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. warga sekitar sudah resah sejak kemarin,22.58
-HIST-0012,sampah,Darurat,4,20,1.61,0,2,Tumpukan sampah liar di pinggir jalan,Sampah rumah tangga menumpuk bau busuk dan mengundang lalat di tepi jalan. lokasi dekat sekolah dan permukiman,26.36
-HIST-0190,keamanan,Tinggi,3,4,17.74,0,1,Bangunan liar menutup jarak pandang persimpangan,Lapak liar di sudut jalan membuat titik buta rawan tabrakan. warga sekitar sudah resah sejak kemarin,25.47
-HIST-0063,penerangan,Sedang,2,25,17.15,0,1,Lampu taman berkedip tidak stabil,Penerangan taman redup dan sering padam pada malam hari. akses jalan warga terganggu cukup lama,50.69
-HIST-0013,penerangan,Rendah,1,1,12.4,1,3,Lampu jalan redup tertutup dahan,Cahaya lampu penerangan terhalang ranting pohon rimbun. kondisi makin parah saat sore hari,28.85
-HIST-0181,infrastruktur,Darurat,4,17,5.17,1,2,Jembatan penyeberangan berkarat dan goyang,Besi pegangan jembatan mulai keropos dan lantai berlubang perlu perbaikan. warga sekitar sudah resah sejak kemarin,47.97
-HIST-0173,penerangan,Darurat,4,20,9.88,0,3,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. lokasi dekat sekolah dan permukiman,36.56
-HIST-0154,drainase,Darurat,4,24,16.18,0,3,Tanggul sungai kecil retak rembes,Dinding penahan air drainase mulai retak saat debit air naik. sudah dilaporkan sebelumnya ke RT,49.22
-HIST-0115,keamanan,Tinggi,3,17,9.28,1,1,Pagar pengaman sekolah rusak,Pagar besi pembatas jalan di depan sekolah patah membahayakan siswa. sudah dilaporkan sebelumnya ke RT,43.45
-HIST-0230,keamanan,Tinggi,3,6,7.59,0,3,Pagar pengaman sekolah rusak,Pagar besi pembatas jalan di depan sekolah patah membahayakan siswa. tolong petugas dinas terkait cek lapangan,21.42
-HIST-0153,penerangan,Sedang,2,2,6.95,0,3,Lampu taman berkedip tidak stabil,Penerangan taman redup dan sering padam pada malam hari. lokasi dekat sekolah dan permukiman,20.57
-HIST-0026,infrastruktur,Sedang,2,13,16.29,1,1,Trotoar retak dan paving lepas,Paving blok trotoar pecah berantakan membuat pejalan kaki tersandung. warga sekitar sudah resah sejak kemarin,54.68
-HIST-0018,penerangan,Darurat,4,6,5.14,0,2,Kabel tiang listrik menjuntai rendah,Kabel lampu jalan terkelupas hampir menyentuh tanah sangat berbahaya. warga sekitar sudah resah sejak kemarin,16.24
-HIST-0053,penerangan,Tinggi,3,23,9.56,1,1,Lampu penerangan jalan umum mati total,Sepanjang jalan gelap gulita saat malam hari rawan kecelakaan dan kejahatan. sudah dilaporkan sebelumnya ke RT,49.98
-HIST-0062,sampah,Darurat,4,2,5.05,0,2,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. sudah dilaporkan sebelumnya ke RT,8.76
-HIST-0005,keamanan,Rendah,1,18,5.63,0,2,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. lokasi dekat sekolah dan permukiman,35.66
-HIST-0197,sampah,Sedang,2,1,1.92,0,3,Pembuangan limbah rumah tangga sembarangan,Warga membuang sampah sembarangan di lahan kosong dekat pasar. akses jalan warga terganggu cukup lama,8.11
-HIST-0158,penerangan,Tinggi,3,22,17.38,0,1,Panel box PJU terbuka tanpa kunci,Kotak panel listrik lampu jalan terbuka saat hujan rawan korsleting. sudah dilaporkan sebelumnya ke RT,50.08
-HIST-0108,penerangan,Darurat,4,8,8.57,1,2,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. tolong petugas dinas terkait cek lapangan,30.92
-HIST-0170,keamanan,Tinggi,3,16,12.68,1,3,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. akses jalan warga terganggu cukup lama,46.39
-HIST-0208,penerangan,Rendah,1,16,9.59,1,3,Lampu jalan redup tertutup dahan,Cahaya lampu penerangan terhalang ranting pohon rimbun. mohon segera ditindaklanjuti dekat area sampah,46.35
-HIST-0009,drainase,Darurat,4,13,5.19,1,3,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. tolong petugas dinas terkait cek lapangan,37.09
-HIST-0029,drainase,Darurat,4,3,10.91,0,1,Tanggul sungai kecil retak rembes,Dinding penahan air drainase mulai retak saat debit air naik. warga sekitar sudah resah sejak kemarin dekat area infrastruktur,20.42
-HIST-0196,infrastruktur,Sedang,2,19,16.98,1,3,Jalan kampung retak ringan,Permukaan jalan paving bergelombang sedikit di depan balai warga. kondisi makin parah saat sore hari,61.22
-HIST-0186,infrastruktur,Tinggi,3,21,5.38,0,1,Pembatas jalan roboh tertabrak,Separator beton di tengah jalan miring menghalangi lalu lintas. warga sekitar sudah resah sejak kemarin,50.24
-HIST-0225,keamanan,Tinggi,3,11,5.48,0,3,Pagar pengaman sekolah rusak,Pagar besi pembatas jalan di depan sekolah patah membahayakan siswa. mohon segera ditindaklanjuti dekat area infrastruktur,20.67
-HIST-0049,drainase,Tinggi,3,20,11.96,0,2,Genangan air setinggi betis setelah hujan,Air hujan tidak mengalir lancar ke sungai akibat sedimentasi parit. kondisi makin parah saat sore hari,45.96
-HIST-0071,infrastruktur,Tinggi,3,3,5.38,0,2,Pembatas jalan roboh tertabrak,Separator beton di tengah jalan miring menghalangi lalu lintas. kondisi makin parah saat sore hari,22.06
-HIST-0040,keamanan,Rendah,1,8,15.63,0,1,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. sudah dilaporkan sebelumnya ke RT,35.94
-HIST-0089,drainase,Darurat,4,19,10.77,1,3,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. tolong petugas dinas terkait cek lapangan,49.16
-HIST-0118,penerangan,Tinggi,3,12,2.4,1,1,Panel box PJU terbuka tanpa kunci,Kotak panel listrik lampu jalan terbuka saat hujan rawan korsleting. kondisi makin parah saat sore hari,28.73
-HIST-0064,drainase,Rendah,1,25,1.04,1,1,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. akses jalan warga terganggu cukup lama,54.04
+HIST-0099,drainase,Darurat,4,16,6.54,0,3,Tanggul sungai kecil retak rembes,Dinding penahan air drainase mulai retak saat debit air naik. rawan bahaya bagi anak-anak dan lansia,11.09
+HIST-0086,infrastruktur,Sedang,2,5,16.4,0,1,Trotoar retak dan paving lepas,Paving blok trotoar pecah berantakan membuat pejalan kaki tersandung. sudah dilaporkan sebelumnya ke RT,22.32
+HIST-0111,infrastruktur,Tinggi,3,10,17.87,0,3,Jalan berlubang dalam di dekat pertigaan,Aspal jalan ambles berlubang besar membahayakan pengendara motor dan mobil. tolong petugas dinas terkait cek lapangan,24.56
+HIST-0142,sampah,Tinggi,3,22,10.88,0,2,Tumpukan sampah liar di pinggir jalan,Sampah rumah tangga menumpuk bau busuk dan mengundang lalat di tepi jalan. akses jalan warga terganggu cukup lama,17.35
+HIST-0055,keamanan,Rendah,1,6,13.51,0,2,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. sudah dilaporkan sebelumnya ke RT,9.7
+HIST-0104,drainase,Rendah,1,25,9.04,0,3,Saluran air perlu pengerukan rutin,Endapan pasir mulai menumpuk di dasar selokan perumahan. sudah dilaporkan sebelumnya ke RT,20.3
+HIST-0008,penerangan,Rendah,1,21,12.54,1,2,Lampu jalan redup tertutup dahan,Cahaya lampu penerangan terhalang ranting pohon rimbun. tolong petugas dinas terkait cek lapangan,18.44
+HIST-0007,sampah,Darurat,4,22,5.17,0,3,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. akses jalan warga terganggu cukup lama,13.96
+HIST-0081,infrastruktur,Rendah,1,10,1.99,1,3,Jalan kampung retak ringan,Permukaan jalan paving bergelombang sedikit di depan balai warga. mohon segera ditindaklanjuti,22.61
+HIST-0076,infrastruktur,Rendah,1,24,9.88,0,1,Jembatan penyeberangan berkarat dan goyang,Besi pegangan jembatan mulai keropos dan lantai berlubang perlu perbaikan. tolong petugas dinas terkait cek lapangan,29.57
+HIST-0175,keamanan,Tinggi,3,17,10.2,0,2,Pagar pengaman sekolah rusak,Pagar besi pembatas jalan di depan sekolah patah membahayakan siswa. lokasi dekat sekolah dan permukiman,12.73
+HIST-0209,drainase,Tinggi,3,13,17.84,0,2,Penutup gorong-gorong hilang dan jebol,Lubang drainase terbuka lebar tanpa penutup besi membahayakan pejalan kaki. akses jalan warga terganggu cukup lama,15.35
+HIST-0201,infrastruktur,Darurat,4,8,2.97,1,2,Jalan berlubang dalam di dekat pertigaan,Aspal jalan ambles berlubang besar membahayakan pengendara motor dan mobil. akses jalan warga terganggu cukup lama,20.41
+HIST-0150,keamanan,Tinggi,3,21,1.82,0,3,Cermin cembung tikungan jalan pecah,Kaca pengawas persimpangan retak tidak terlihat dari arah berlawanan. warga sekitar sudah resah sejak kemarin,10.99
+HIST-0074,drainase,Tinggi,3,8,7.58,1,3,Selokan dangkal berbau tidak sedap,Aliran air got terhenti dan menimbulkan genangan hitam di depan ruko. rawan bahaya bagi anak-anak dan lansia,11.73
+HIST-0017,sampah,Tinggi,3,3,2.0,0,1,Kontainer sampah penuh tidak diangkut,Bak sampah TPS meluber ke badan jalan karena belum diangkut truk. mohon segera ditindaklanjuti,5.55
+HIST-0120,keamanan,Tinggi,3,16,2.53,1,3,Cermin cembung tikungan jalan pecah,Kaca pengawas persimpangan retak tidak terlihat dari arah berlawanan. mohon segera ditindaklanjuti,11.16
+HIST-0065,keamanan,Rendah,1,4,10.37,1,3,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. warga sekitar sudah resah sejak kemarin,9.2
+HIST-0072,sampah,Sedang,2,16,4.21,0,2,Sampah plastik menyumbat selokan taman,Banyak plastik dan botol bekas berserakan di area taman kota. mohon segera ditindaklanjuti,11.06
+HIST-0221,infrastruktur,Sedang,2,16,2.26,0,1,Trotoar retak dan paving lepas,Paving blok trotoar pecah berantakan membuat pejalan kaki tersandung. tolong petugas dinas terkait cek lapangan dekat area keamanan,25.61
+HIST-0160,keamanan,Sedang,2,11,14.73,0,3,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. kondisi makin parah saat sore hari,12.33
+HIST-0094,drainase,Tinggi,3,15,15.91,0,1,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. tolong petugas dinas terkait cek lapangan,15.46
+HIST-0193,penerangan,Tinggi,3,5,15.86,0,3,Lampu penerangan jalan umum mati total,Sepanjang jalan gelap gulita saat malam hari rawan kecelakaan dan kejahatan. rawan bahaya bagi anak-anak dan lansia,6.89
+HIST-0124,drainase,Darurat,4,21,10.95,1,2,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. rawan bahaya bagi anak-anak dan lansia,18.78
+HIST-0159,drainase,Tinggi,3,10,17.43,0,2,Genangan air setinggi betis setelah hujan,Air hujan tidak mengalir lancar ke sungai akibat sedimentasi parit. lokasi dekat sekolah dan permukiman,15.73
+HIST-0167,sampah,Tinggi,3,18,16.85,0,3,Kontainer sampah penuh tidak diangkut,Bak sampah TPS meluber ke badan jalan karena belum diangkut truk. kondisi makin parah saat sore hari dekat area keamanan,16.34
+HIST-0022,sampah,Sedang,2,14,3.83,1,2,Pembuangan limbah rumah tangga sembarangan,Warga membuang sampah sembarangan di lahan kosong dekat pasar. rawan bahaya bagi anak-anak dan lansia,10.55
+HIST-0141,infrastruktur,Sedang,2,22,7.92,0,2,Trotoar retak dan paving lepas,Paving blok trotoar pecah berantakan membuat pejalan kaki tersandung. mohon segera ditindaklanjuti,27.4
+HIST-0191,infrastruktur,Sedang,2,15,14.56,0,3,Aspal mengelupas di jalur utama,Lapisan aspal rusak sepanjang lima puluh meter dan berdebu. mohon segera ditindaklanjuti,26.79
+HIST-0121,infrastruktur,Sedang,2,24,12.69,0,3,Trotoar retak dan paving lepas,Paving blok trotoar pecah berantakan membuat pejalan kaki tersandung. sudah dilaporkan sebelumnya ke RT,29.92
+HIST-0092,sampah,Darurat,4,15,2.04,1,1,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. sudah dilaporkan sebelumnya ke RT,11.42
+HIST-0157,sampah,Sedang,2,20,1.42,0,2,Sampah plastik menyumbat selokan taman,Banyak plastik dan botol bekas berserakan di area taman kota. sudah dilaporkan sebelumnya ke RT,12.81
+HIST-0204,drainase,Darurat,4,21,12.27,0,1,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. kondisi makin parah saat sore hari,18.16
+HIST-0217,sampah,Sedang,2,16,6.6,0,3,Sampah plastik menyumbat selokan taman,Banyak plastik dan botol bekas berserakan di area taman kota. tolong petugas dinas terkait cek lapangan,12.14
+HIST-0010,keamanan,Tinggi,3,15,3.0,1,3,Bangunan liar menutup jarak pandang persimpangan,Lapak liar di sudut jalan membuat titik buta rawan tabrakan. rawan bahaya bagi anak-anak dan lansia,9.45
+HIST-0169,drainase,Tinggi,3,12,4.63,0,2,Genangan air setinggi betis setelah hujan,Air hujan tidak mengalir lancar ke sungai akibat sedimentasi parit. mohon segera ditindaklanjuti,11.3
+HIST-0219,drainase,Darurat,4,21,4.99,0,1,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. kondisi makin parah saat sore hari,15.13
+HIST-0052,sampah,Sedang,2,13,4.77,0,1,Pembuangan limbah rumah tangga sembarangan,Warga membuang sampah sembarangan di lahan kosong dekat pasar. tolong petugas dinas terkait cek lapangan,11.24
+HIST-0088,penerangan,Sedang,2,14,13.35,0,1,Lampu taman berkedip tidak stabil,Penerangan taman redup dan sering padam pada malam hari. rawan bahaya bagi anak-anak dan lansia,11.38
+HIST-0001,infrastruktur,Rendah,1,5,13.39,0,3,Jalan kampung retak ringan,Permukaan jalan paving bergelombang sedikit di depan balai warga. lokasi dekat sekolah dan permukiman dekat area drainase,23.24
+HIST-0178,penerangan,Darurat,4,2,5.64,1,1,Panel box PJU terbuka tanpa kunci,Kotak panel listrik lampu jalan terbuka saat hujan rawan korsleting. warga sekitar sudah resah sejak kemarin,5.08
+HIST-0224,drainase,Rendah,1,13,14.29,1,3,Penutup gorong-gorong hilang dan jebol,Lubang drainase terbuka lebar tanpa penutup besi membahayakan pejalan kaki. sudah dilaporkan sebelumnya ke RT,16.07
+HIST-0080,keamanan,Sedang,2,3,7.51,1,3,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. kondisi makin parah saat sore hari,7.09
+HIST-0079,drainase,Darurat,4,4,15.77,0,2,Tanggul sungai kecil retak rembes,Dinding penahan air drainase mulai retak saat debit air naik. kondisi makin parah saat sore hari,9.86
+HIST-0004,drainase,Tinggi,3,20,5.13,1,2,Genangan air setinggi betis setelah hujan,Air hujan tidak mengalir lancar ke sungai akibat sedimentasi parit. lokasi dekat sekolah dan permukiman,17.19
+HIST-0192,sampah,Rendah,1,19,1.79,0,3,Sisa ranting pohon menumpuk di trotoar,Bekas tebangan ranting belum dibersihkan petugas kebersihan. rawan bahaya bagi anak-anak dan lansia,12.46
+HIST-0050,keamanan,Tinggi,3,22,11.58,0,1,Bangunan liar menutup jarak pandang persimpangan,Lapak liar di sudut jalan membuat titik buta rawan tabrakan. warga sekitar sudah resah sejak kemarin,13.89
+HIST-0210,keamanan,Rendah,1,1,6.95,0,2,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. rawan bahaya bagi anak-anak dan lansia,4.54
+HIST-0059,drainase,Sedang,2,13,15.44,0,2,Selokan dangkal berbau tidak sedap,Aliran air got terhenti dan menimbulkan genangan hitam di depan ruko. rawan bahaya bagi anak-anak dan lansia dekat area penerangan,14.78
+HIST-0147,sampah,Sedang,2,3,8.14,1,2,Pembuangan limbah rumah tangga sembarangan,Warga membuang sampah sembarangan di lahan kosong dekat pasar. rawan bahaya bagi anak-anak dan lansia,8.02
+HIST-0130,keamanan,Sedang,2,3,6.14,1,1,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. rawan bahaya bagi anak-anak dan lansia,6.22
+HIST-0218,penerangan,Tinggi,3,12,17.21,0,2,Panel box PJU terbuka tanpa kunci,Kotak panel listrik lampu jalan terbuka saat hujan rawan korsleting. sudah dilaporkan sebelumnya ke RT,12.53
+HIST-0185,keamanan,Tinggi,3,20,3.19,0,2,Pagar pengaman sekolah rusak,Pagar besi pembatas jalan di depan sekolah patah membahayakan siswa. akses jalan warga terganggu cukup lama,9.71
+HIST-0023,penerangan,Sedang,2,2,12.28,0,1,Lampu taman berkedip tidak stabil,Penerangan taman redup dan sering padam pada malam hari. sudah dilaporkan sebelumnya ke RT,8.25
+HIST-0227,sampah,Darurat,4,19,12.3,1,3,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. warga sekitar sudah resah sejak kemarin dekat area drainase,16.94
+HIST-0067,sampah,Darurat,4,3,10.86,0,1,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. sudah dilaporkan sebelumnya ke RT,7.99
+HIST-0133,penerangan,Tinggi,3,9,7.05,1,2,Panel box PJU terbuka tanpa kunci,Kotak panel listrik lampu jalan terbuka saat hujan rawan korsleting. lokasi dekat sekolah dan permukiman,10.52
+HIST-0070,keamanan,Tinggi,3,25,8.96,0,3,Bangunan liar menutup jarak pandang persimpangan,Lapak liar di sudut jalan membuat titik buta rawan tabrakan. kondisi makin parah saat sore hari,13.86
+HIST-0068,penerangan,Tinggi,3,2,6.58,0,2,Panel box PJU terbuka tanpa kunci,Kotak panel listrik lampu jalan terbuka saat hujan rawan korsleting. lokasi dekat sekolah dan permukiman,4.78
+HIST-0087,sampah,Tinggi,3,19,16.62,0,2,Tumpukan sampah liar di pinggir jalan,Sampah rumah tangga menumpuk bau busuk dan mengundang lalat di tepi jalan. warga sekitar sudah resah sejak kemarin,15.99
+HIST-0187,sampah,Darurat,4,18,2.56,0,3,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. warga sekitar sudah resah sejak kemarin,7.25
+HIST-0239,drainase,Darurat,4,6,17.87,0,1,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. warga sekitar sudah resah sejak kemarin,12.47
+HIST-0114,drainase,Rendah,1,19,6.89,1,2,Saluran air perlu pengerukan rutin,Endapan pasir mulai menumpuk di dasar selokan perumahan. mohon segera ditindaklanjuti,17.11
+HIST-0145,keamanan,Rendah,1,2,8.13,0,1,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. akses jalan warga terganggu cukup lama,7.01
+HIST-0033,penerangan,Darurat,4,12,5.49,0,3,Kabel tiang listrik menjuntai rendah,Kabel lampu jalan terkelupas hampir menyentuh tanah sangat berbahaya. akses jalan warga terganggu cukup lama,6.57
+HIST-0044,drainase,Tinggi,3,6,10.66,0,1,Saluran air perlu pengerukan rutin,Endapan pasir mulai menumpuk di dasar selokan perumahan. akses jalan warga terganggu cukup lama,11.7
+HIST-0093,penerangan,Darurat,4,14,1.45,0,3,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. mohon segera ditindaklanjuti,6.46
+HIST-0229,drainase,Darurat,4,9,17.2,0,3,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. kondisi makin parah saat sore hari,12.54
+HIST-0102,sampah,Sedang,2,17,16.43,1,1,Sampah plastik menyumbat selokan taman,Banyak plastik dan botol bekas berserakan di area taman kota. lokasi dekat sekolah dan permukiman,20.06
+HIST-0030,keamanan,Rendah,1,14,12.0,0,2,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. tolong petugas dinas terkait cek lapangan,13.97
+HIST-0125,keamanan,Tinggi,3,25,10.2,0,1,Cermin cembung tikungan jalan pecah,Kaca pengawas persimpangan retak tidak terlihat dari arah berlawanan. warga sekitar sudah resah sejak kemarin,15.48
+HIST-0220,keamanan,Rendah,1,19,4.69,1,3,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. kondisi makin parah saat sore hari,13.36
+HIST-0020,keamanan,Sedang,2,1,1.74,0,1,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. akses jalan warga terganggu cukup lama dekat area sampah,2.96
+HIST-0038,penerangan,Tinggi,3,19,10.17,0,1,Lampu penerangan jalan umum mati total,Sepanjang jalan gelap gulita saat malam hari rawan kecelakaan dan kejahatan. warga sekitar sudah resah sejak kemarin,13.06
+HIST-0128,penerangan,Rendah,1,25,6.84,0,2,Lampu jalan redup tertutup dahan,Cahaya lampu penerangan terhalang ranting pohon rimbun. lokasi dekat sekolah dan permukiman,16.37
+HIST-0156,infrastruktur,Rendah,1,17,9.65,1,2,Jalan kampung retak ringan,Permukaan jalan paving bergelombang sedikit di depan balai warga. warga sekitar sudah resah sejak kemarin dekat area keamanan,28.54
+HIST-0203,penerangan,Darurat,4,3,17.04,0,1,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. rawan bahaya bagi anak-anak dan lansia,7.6
+HIST-0151,infrastruktur,Sedang,2,15,12.42,0,3,Aspal mengelupas di jalur utama,Lapisan aspal rusak sepanjang lima puluh meter dan berdebu. rawan bahaya bagi anak-anak dan lansia,24.97
+HIST-0140,keamanan,Tinggi,3,19,10.93,0,1,Pagar pengaman sekolah rusak,Pagar besi pembatas jalan di depan sekolah patah membahayakan siswa. kondisi makin parah saat sore hari,13.67
+HIST-0003,penerangan,Rendah,1,1,13.78,1,2,Lampu jalan redup tertutup dahan,Cahaya lampu penerangan terhalang ranting pohon rimbun. sudah dilaporkan sebelumnya ke RT,9.04
+HIST-0132,sampah,Darurat,4,14,6.43,0,2,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. tolong petugas dinas terkait cek lapangan,9.47
+HIST-0231,infrastruktur,Darurat,4,12,11.26,1,1,Jembatan penyeberangan berkarat dan goyang,Besi pegangan jembatan mulai keropos dan lantai berlubang perlu perbaikan. lokasi dekat sekolah dan permukiman,23.76
+HIST-0073,penerangan,Sedang,2,7,2.0,0,2,Lampu taman berkedip tidak stabil,Penerangan taman redup dan sering padam pada malam hari. kondisi makin parah saat sore hari,4.67
+HIST-0006,infrastruktur,Tinggi,3,8,15.66,0,2,Jalan berlubang dalam di dekat pertigaan,Aspal jalan ambles berlubang besar membahayakan pengendara motor dan mobil. tolong petugas dinas terkait cek lapangan,22.57
+HIST-0149,drainase,Darurat,4,24,17.27,0,1,Tanggul sungai kecil retak rembes,Dinding penahan air drainase mulai retak saat debit air naik. tolong petugas dinas terkait cek lapangan,20.49
+HIST-0171,infrastruktur,Sedang,2,1,4.98,0,3,Aspal mengelupas di jalur utama,Lapisan aspal rusak sepanjang lima puluh meter dan berdebu. rawan bahaya bagi anak-anak dan lansia,18.04
+HIST-0177,sampah,Tinggi,3,11,14.74,1,3,Tumpukan sampah liar di pinggir jalan,Sampah rumah tangga menumpuk bau busuk dan mengundang lalat di tepi jalan. akses jalan warga terganggu cukup lama,12.46
+HIST-0109,drainase,Rendah,1,10,12.36,1,2,Saluran air perlu pengerukan rutin,Endapan pasir mulai menumpuk di dasar selokan perumahan. mohon segera ditindaklanjuti,18.89
+HIST-0041,infrastruktur,Sedang,2,14,14.54,0,1,Aspal mengelupas di jalur utama,Lapisan aspal rusak sepanjang lima puluh meter dan berdebu. mohon segera ditindaklanjuti,26.42
+HIST-0211,infrastruktur,Tinggi,3,23,11.51,0,2,Pembatas jalan roboh tertabrak,Separator beton di tengah jalan miring menghalangi lalu lintas. kondisi makin parah saat sore hari,30.07
+HIST-0172,sampah,Rendah,1,4,1.34,0,3,Sisa ranting pohon menumpuk di trotoar,Bekas tebangan ranting belum dibersihkan petugas kebersihan. lokasi dekat sekolah dan permukiman,5.32
+HIST-0101,infrastruktur,Rendah,1,21,17.66,0,1,Jalan kampung retak ringan,Permukaan jalan paving bergelombang sedikit di depan balai warga. sudah dilaporkan sebelumnya ke RT,33.27
+HIST-0240,keamanan,Sedang,2,24,10.03,0,1,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. mohon segera ditindaklanjuti,15.38
+HIST-0179,drainase,Darurat,4,18,8.78,1,3,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. akses jalan warga terganggu cukup lama,16.38
+HIST-0047,sampah,Sedang,2,10,12.17,0,3,Sampah plastik menyumbat selokan taman,Banyak plastik dan botol bekas berserakan di area taman kota. lokasi dekat sekolah dan permukiman,11.33
+HIST-0034,drainase,Rendah,1,22,2.31,0,2,Saluran air perlu pengerukan rutin,Endapan pasir mulai menumpuk di dasar selokan perumahan. mohon segera ditindaklanjuti,15.27
+HIST-0237,sampah,Rendah,1,2,16.86,1,2,Sisa ranting pohon menumpuk di trotoar,Bekas tebangan ranting belum dibersihkan petugas kebersihan. akses jalan warga terganggu cukup lama,13.26
+HIST-0046,infrastruktur,Tinggi,3,3,17.11,0,3,Jalan berlubang dalam di dekat pertigaan,Aspal jalan ambles berlubang besar membahayakan pengendara motor dan mobil. sudah dilaporkan sebelumnya ke RT dekat area penerangan,20.89
+HIST-0084,drainase,Darurat,4,23,10.89,0,1,Tanggul sungai kecil retak rembes,Dinding penahan air drainase mulai retak saat debit air naik. lokasi dekat sekolah dan permukiman,18.09
+HIST-0168,penerangan,Darurat,4,14,2.1,0,2,Kabel tiang listrik menjuntai rendah,Kabel lampu jalan terkelupas hampir menyentuh tanah sangat berbahaya. kondisi makin parah saat sore hari,6.29
+HIST-0198,penerangan,Tinggi,3,21,17.24,0,3,Lampu jalan redup tertutup dahan,Cahaya lampu penerangan terhalang ranting pohon rimbun. sudah dilaporkan sebelumnya ke RT,16.5
+HIST-0131,infrastruktur,Darurat,4,10,8.44,0,1,Jembatan penyeberangan berkarat dan goyang,Besi pegangan jembatan mulai keropos dan lantai berlubang perlu perbaikan. akses jalan warga terganggu cukup lama,21.17
+HIST-0155,keamanan,Tinggi,3,5,17.26,0,2,Bangunan liar menutup jarak pandang persimpangan,Lapak liar di sudut jalan membuat titik buta rawan tabrakan. tolong petugas dinas terkait cek lapangan,9.32
+HIST-0146,infrastruktur,Tinggi,3,4,7.59,0,1,Pembatas jalan roboh tertabrak,Separator beton di tengah jalan miring menghalangi lalu lintas. sudah dilaporkan sebelumnya ke RT,17.96
+HIST-0042,sampah,Tinggi,3,8,3.99,0,2,Tumpukan sampah liar di pinggir jalan,Sampah rumah tangga menumpuk bau busuk dan mengundang lalat di tepi jalan. sudah dilaporkan sebelumnya ke RT,8.72
+HIST-0182,sampah,Tinggi,3,10,8.3,0,1,Kontainer sampah penuh tidak diangkut,Bak sampah TPS meluber ke badan jalan karena belum diangkut truk. kondisi makin parah saat sore hari,10.39
+HIST-0031,infrastruktur,Darurat,4,9,7.43,0,2,Jembatan penyeberangan berkarat dan goyang,Besi pegangan jembatan mulai keropos dan lantai berlubang perlu perbaikan. tolong petugas dinas terkait cek lapangan,18.0
+HIST-0051,infrastruktur,Rendah,1,2,4.78,0,1,Jalan kampung retak ringan,Permukaan jalan paving bergelombang sedikit di depan balai warga. kondisi makin parah saat sore hari,16.77
+HIST-0027,sampah,Rendah,1,10,7.9,0,3,Sisa ranting pohon menumpuk di trotoar,Bekas tebangan ranting belum dibersihkan petugas kebersihan. kondisi makin parah saat sore hari,10.22
+HIST-0091,infrastruktur,Sedang,2,11,12.23,0,2,Aspal mengelupas di jalur utama,Lapisan aspal rusak sepanjang lima puluh meter dan berdebu. lokasi dekat sekolah dan permukiman,23.29
+HIST-0189,drainase,Rendah,1,18,9.99,0,1,Saluran air perlu pengerukan rutin,Endapan pasir mulai menumpuk di dasar selokan perumahan. akses jalan warga terganggu cukup lama,17.11
+HIST-0090,keamanan,Tinggi,3,9,3.68,0,3,Cermin cembung tikungan jalan pecah,Kaca pengawas persimpangan retak tidak terlihat dari arah berlawanan. rawan bahaya bagi anak-anak dan lansia,4.68
+HIST-0032,sampah,Tinggi,3,4,1.78,1,2,Tumpukan sampah liar di pinggir jalan,Sampah rumah tangga menumpuk bau busuk dan mengundang lalat di tepi jalan. mohon segera ditindaklanjuti,6.92
+HIST-0226,infrastruktur,Sedang,2,11,3.34,0,2,Trotoar retak dan paving lepas,Paving blok trotoar pecah berantakan membuat pejalan kaki tersandung. rawan bahaya bagi anak-anak dan lansia,20.78
+HIST-0233,penerangan,Darurat,4,12,1.87,0,1,Kabel tiang listrik menjuntai rendah,Kabel lampu jalan terkelupas hampir menyentuh tanah sangat berbahaya. lokasi dekat sekolah dan permukiman,7.08
+HIST-0096,infrastruktur,Sedang,2,23,5.28,0,2,Trotoar retak dan paving lepas,Paving blok trotoar pecah berantakan membuat pejalan kaki tersandung. rawan bahaya bagi anak-anak dan lansia,27.26
+HIST-0214,drainase,Sedang,2,18,6.19,0,3,Selokan dangkal berbau tidak sedap,Aliran air got terhenti dan menimbulkan genangan hitam di depan ruko. mohon segera ditindaklanjuti,15.8
+HIST-0206,infrastruktur,Darurat,4,25,10.12,0,3,Jembatan penyeberangan berkarat dan goyang,Besi pegangan jembatan mulai keropos dan lantai berlubang perlu perbaikan. kondisi makin parah saat sore hari,28.26
+HIST-0025,keamanan,Sedang,2,4,1.39,0,1,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. rawan bahaya bagi anak-anak dan lansia,6.0
+HIST-0028,penerangan,Rendah,1,24,5.99,1,2,Kabel tiang listrik menjuntai rendah,Kabel lampu jalan terkelupas hampir menyentuh tanah sangat berbahaya. kondisi makin parah saat sore hari,16.06
+HIST-0002,sampah,Tinggi,3,1,10.32,0,3,Tumpukan sampah liar di pinggir jalan,Sampah rumah tangga menumpuk bau busuk dan mengundang lalat di tepi jalan. lokasi dekat sekolah dan permukiman,6.45
+HIST-0126,infrastruktur,Tinggi,3,5,9.95,0,1,Pembatas jalan roboh tertabrak,Separator beton di tengah jalan miring menghalangi lalu lintas. mohon segera ditindaklanjuti,20.58
+HIST-0200,keamanan,Tinggi,3,13,2.79,0,3,Bangunan liar menutup jarak pandang persimpangan,Lapak liar di sudut jalan membuat titik buta rawan tabrakan. akses jalan warga terganggu cukup lama,7.65
+HIST-0164,drainase,Tinggi,3,22,13.09,0,3,Tanggul sungai kecil retak rembes,Dinding penahan air drainase mulai retak saat debit air naik. warga sekitar sudah resah sejak kemarin,19.64
+HIST-0043,penerangan,Sedang,2,13,6.24,0,2,Lampu taman berkedip tidak stabil,Penerangan taman redup dan sering padam pada malam hari. tolong petugas dinas terkait cek lapangan,8.85
+HIST-0117,sampah,Darurat,4,12,2.08,0,2,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. sudah dilaporkan sebelumnya ke RT,6.51
+HIST-0112,sampah,Darurat,4,10,14.08,1,2,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. mohon segera ditindaklanjuti,12.65
+HIST-0054,drainase,Tinggi,3,20,6.05,0,2,Penutup gorong-gorong hilang dan jebol,Lubang drainase terbuka lebar tanpa penutup besi membahayakan pejalan kaki. rawan bahaya bagi anak-anak dan lansia,15.04
+HIST-0123,penerangan,Tinggi,3,18,16.28,0,1,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. tolong petugas dinas terkait cek lapangan,14.23
+HIST-0205,keamanan,Sedang,2,12,13.87,0,2,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. sudah dilaporkan sebelumnya ke RT,12.8
+HIST-0137,sampah,Sedang,2,8,14.63,0,3,Sampah plastik menyumbat selokan taman,Banyak plastik dan botol bekas berserakan di area taman kota. akses jalan warga terganggu cukup lama,10.44
+HIST-0019,drainase,Tinggi,3,22,11.87,0,3,Penutup gorong-gorong hilang dan jebol,Lubang drainase terbuka lebar tanpa penutup besi membahayakan pejalan kaki. tolong petugas dinas terkait cek lapangan,17.31
+HIST-0011,infrastruktur,Tinggi,3,19,7.49,1,1,Pembatas jalan roboh tertabrak,Separator beton di tengah jalan miring menghalangi lalu lintas. kondisi makin parah saat sore hari,26.98
+HIST-0162,sampah,Tinggi,3,4,9.38,0,3,Kontainer sampah penuh tidak diangkut,Bak sampah TPS meluber ke badan jalan karena belum diangkut truk. tolong petugas dinas terkait cek lapangan,8.27
+HIST-0069,drainase,Darurat,4,4,8.09,0,2,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. akses jalan warga terganggu cukup lama dekat area keamanan,7.73
+HIST-0014,drainase,Rendah,1,24,15.83,1,3,Genangan air setinggi betis setelah hujan,Air hujan tidak mengalir lancar ke sungai akibat sedimentasi parit. lokasi dekat sekolah dan permukiman,22.1
+HIST-0235,keamanan,Sedang,2,2,8.44,0,2,Keributan dan parkir liar menutup akses,Kendaraan parkir sembarangan di tikungan menghambat ambulans dan warga. lokasi dekat sekolah dan permukiman,4.24
+HIST-0024,drainase,Darurat,4,5,7.88,1,1,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. tolong petugas dinas terkait cek lapangan,10.95
+HIST-0095,keamanan,Tinggi,3,1,10.16,1,1,Bangunan liar menutup jarak pandang persimpangan,Lapak liar di sudut jalan membuat titik buta rawan tabrakan. tolong petugas dinas terkait cek lapangan,6.27
+HIST-0116,infrastruktur,Sedang,2,4,8.7,1,1,Aspal mengelupas di jalur utama,Lapisan aspal rusak sepanjang lima puluh meter dan berdebu. kondisi makin parah saat sore hari,23.52
+HIST-0021,infrastruktur,Sedang,2,9,12.21,1,1,Jalan berlubang dalam di dekat pertigaan,Aspal jalan ambles berlubang besar membahayakan pengendara motor dan mobil. mohon segera ditindaklanjuti,25.01
+HIST-0085,keamanan,Tinggi,3,22,4.58,1,3,Pagar pengaman sekolah rusak,Pagar besi pembatas jalan di depan sekolah patah membahayakan siswa. kondisi makin parah saat sore hari,12.33
+HIST-0222,sampah,Tinggi,3,16,8.86,1,2,Kontainer sampah penuh tidak diangkut,Bak sampah TPS meluber ke badan jalan karena belum diangkut truk. sudah dilaporkan sebelumnya ke RT,13.7
+HIST-0066,infrastruktur,Tinggi,3,4,10.63,0,3,Pembatas jalan roboh tertabrak,Separator beton di tengah jalan miring menghalangi lalu lintas. lokasi dekat sekolah dan permukiman,20.28
+HIST-0212,sampah,Sedang,2,6,9.67,0,2,Pembuangan limbah rumah tangga sembarangan,Warga membuang sampah sembarangan di lahan kosong dekat pasar. tolong petugas dinas terkait cek lapangan,8.71
+HIST-0100,keamanan,Tinggi,3,25,7.69,0,2,Cermin cembung tikungan jalan pecah,Kaca pengawas persimpangan retak tidak terlihat dari arah berlawanan. tolong petugas dinas terkait cek lapangan,16.05
+HIST-0035,keamanan,Tinggi,3,20,4.19,0,3,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. lokasi dekat sekolah dan permukiman,10.4
+HIST-0136,infrastruktur,Darurat,4,5,11.99,1,1,Jembatan penyeberangan berkarat dan goyang,Besi pegangan jembatan mulai keropos dan lantai berlubang perlu perbaikan. akses jalan warga terganggu cukup lama,22.08
+HIST-0176,infrastruktur,Darurat,4,3,6.53,0,3,Jembatan penyeberangan berkarat dan goyang,Besi pegangan jembatan mulai keropos dan lantai berlubang perlu perbaikan. kondisi makin parah saat sore hari,16.98
+HIST-0166,infrastruktur,Sedang,2,14,17.41,0,3,Aspal mengelupas di jalur utama,Lapisan aspal rusak sepanjang lima puluh meter dan berdebu. kondisi makin parah saat sore hari,26.25
+HIST-0184,drainase,Darurat,4,2,2.71,1,3,Genangan air setinggi betis setelah hujan,Air hujan tidak mengalir lancar ke sungai akibat sedimentasi parit. warga sekitar sudah resah sejak kemarin,7.33
+HIST-0144,drainase,Darurat,4,5,7.15,0,3,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. mohon segera ditindaklanjuti,7.11
+HIST-0202,sampah,Tinggi,3,7,13.85,0,3,Kontainer sampah penuh tidak diangkut,Bak sampah TPS meluber ke badan jalan karena belum diangkut truk. akses jalan warga terganggu cukup lama,9.19
+HIST-0119,drainase,Darurat,4,3,11.62,0,3,Tanggul sungai kecil retak rembes,Dinding penahan air drainase mulai retak saat debit air naik. akses jalan warga terganggu cukup lama,8.22
+HIST-0234,drainase,Tinggi,3,15,2.53,1,3,Penutup gorong-gorong hilang dan jebol,Lubang drainase terbuka lebar tanpa penutup besi membahayakan pejalan kaki. warga sekitar sudah resah sejak kemarin,11.63
+HIST-0163,penerangan,Rendah,1,20,2.79,0,1,Lampu jalan redup tertutup dahan,Cahaya lampu penerangan terhalang ranting pohon rimbun. mohon segera ditindaklanjuti,13.06
+HIST-0058,penerangan,Darurat,4,25,10.72,0,3,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. mohon segera ditindaklanjuti,15.22
+HIST-0223,penerangan,Sedang,2,3,11.92,1,3,Lampu taman berkedip tidak stabil,Penerangan taman redup dan sering padam pada malam hari. kondisi makin parah saat sore hari,8.17
+HIST-0122,sampah,Rendah,1,9,1.07,0,2,Sisa ranting pohon menumpuk di trotoar,Bekas tebangan ranting belum dibersihkan petugas kebersihan. lokasi dekat sekolah dan permukiman,7.65
+HIST-0138,penerangan,Tinggi,3,10,16.63,0,1,Lampu penerangan jalan umum mati total,Sepanjang jalan gelap gulita saat malam hari rawan kecelakaan dan kejahatan. kondisi makin parah saat sore hari dekat area drainase,10.38
+HIST-0048,penerangan,Darurat,4,20,10.46,0,1,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. sudah dilaporkan sebelumnya ke RT,13.21
+HIST-0097,sampah,Tinggi,3,20,9.39,0,1,Kontainer sampah penuh tidak diangkut,Bak sampah TPS meluber ke badan jalan karena belum diangkut truk. rawan bahaya bagi anak-anak dan lansia,14.43
+HIST-0183,penerangan,Tinggi,3,20,17.97,1,1,Panel box PJU terbuka tanpa kunci,Kotak panel listrik lampu jalan terbuka saat hujan rawan korsleting. rawan bahaya bagi anak-anak dan lansia,19.13
+HIST-0039,drainase,Tinggi,3,2,16.23,1,1,Genangan air setinggi betis setelah hujan,Air hujan tidak mengalir lancar ke sungai akibat sedimentasi parit. akses jalan warga terganggu cukup lama,12.36
+HIST-0105,keamanan,Sedang,2,8,13.57,0,1,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. tolong petugas dinas terkait cek lapangan,10.14
+HIST-0107,sampah,Sedang,2,14,10.4,0,1,Sampah plastik menyumbat selokan taman,Banyak plastik dan botol bekas berserakan di area taman kota. akses jalan warga terganggu cukup lama,13.7
+HIST-0195,keamanan,Tinggi,3,10,15.3,1,3,Pagar pengaman sekolah rusak,Pagar besi pembatas jalan di depan sekolah patah membahayakan siswa. tolong petugas dinas terkait cek lapangan,12.75
+HIST-0135,keamanan,Rendah,1,22,16.97,0,3,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. akses jalan warga terganggu cukup lama,18.54
+HIST-0098,penerangan,Darurat,4,1,5.45,0,3,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. akses jalan warga terganggu cukup lama,3.53
+HIST-0165,keamanan,Tinggi,3,16,16.32,1,3,Pagar pengaman sekolah rusak,Pagar besi pembatas jalan di depan sekolah patah membahayakan siswa. rawan bahaya bagi anak-anak dan lansia,17.57
+HIST-0238,penerangan,Darurat,4,15,15.72,0,2,Kabel tiang listrik menjuntai rendah,Kabel lampu jalan terkelupas hampir menyentuh tanah sangat berbahaya. sudah dilaporkan sebelumnya ke RT,12.28
+HIST-0213,penerangan,Darurat,4,11,7.83,0,1,Kabel tiang listrik menjuntai rendah,Kabel lampu jalan terkelupas hampir menyentuh tanah sangat berbahaya. tolong petugas dinas terkait cek lapangan dekat area infrastruktur,6.48
+HIST-0127,sampah,Darurat,4,8,10.8,1,2,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. mohon segera ditindaklanjuti,11.93
+HIST-0180,keamanan,Sedang,2,14,16.07,0,2,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. akses jalan warga terganggu cukup lama,14.16
+HIST-0110,keamanan,Tinggi,3,10,3.99,0,2,Pagar pengaman sekolah rusak,Pagar besi pembatas jalan di depan sekolah patah membahayakan siswa. sudah dilaporkan sebelumnya ke RT,5.65
+HIST-0174,drainase,Sedang,2,14,3.78,0,3,Selokan dangkal berbau tidak sedap,Aliran air got terhenti dan menimbulkan genangan hitam di depan ruko. mohon segera ditindaklanjuti,12.82
+HIST-0161,infrastruktur,Rendah,1,12,0.82,0,1,Jalan kampung retak ringan,Permukaan jalan paving bergelombang sedikit di depan balai warga. lokasi dekat sekolah dan permukiman,20.85
+HIST-0045,keamanan,Sedang,2,14,11.11,0,2,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. sudah dilaporkan sebelumnya ke RT,12.11
+HIST-0152,sampah,Darurat,4,21,5.8,1,1,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. akses jalan warga terganggu cukup lama,13.93
+HIST-0143,penerangan,Tinggi,3,1,4.08,0,1,Lampu penerangan jalan umum mati total,Sepanjang jalan gelap gulita saat malam hari rawan kecelakaan dan kejahatan. tolong petugas dinas terkait cek lapangan,2.84
+HIST-0016,infrastruktur,Tinggi,3,4,16.76,0,2,Pembatas jalan roboh tertabrak,Separator beton di tengah jalan miring menghalangi lalu lintas. mohon segera ditindaklanjuti,20.7
+HIST-0236,infrastruktur,Rendah,1,1,13.55,0,1,Jalan kampung retak ringan,Permukaan jalan paving bergelombang sedikit di depan balai warga. kondisi makin parah saat sore hari,20.74
+HIST-0077,sampah,Tinggi,3,19,17.59,0,2,Kontainer sampah penuh tidak diangkut,Bak sampah TPS meluber ke badan jalan karena belum diangkut truk. tolong petugas dinas terkait cek lapangan,18.55
+HIST-0106,infrastruktur,Tinggi,3,1,1.3,0,2,Jalan berlubang dalam di dekat pertigaan,Aspal jalan ambles berlubang besar membahayakan pengendara motor dan mobil. rawan bahaya bagi anak-anak dan lansia,13.65
+HIST-0057,sampah,Sedang,2,23,3.17,1,2,Sampah plastik menyumbat selokan taman,Banyak plastik dan botol bekas berserakan di area taman kota. lokasi dekat sekolah dan permukiman,15.27
+HIST-0134,drainase,Darurat,4,5,10.24,0,3,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. sudah dilaporkan sebelumnya ke RT,9.63
+HIST-0228,penerangan,Darurat,4,6,17.68,0,1,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. akses jalan warga terganggu cukup lama,7.48
+HIST-0037,sampah,Tinggi,3,9,3.33,0,3,Tumpukan sampah liar di pinggir jalan,Sampah rumah tangga menumpuk bau busuk dan mengundang lalat di tepi jalan. akses jalan warga terganggu cukup lama,7.0
+HIST-0078,penerangan,Sedang,2,23,9.85,1,1,Lampu taman berkedip tidak stabil,Penerangan taman redup dan sering padam pada malam hari. tolong petugas dinas terkait cek lapangan,17.09
+HIST-0061,infrastruktur,Sedang,2,20,9.85,0,3,Aspal mengelupas di jalur utama,Lapisan aspal rusak sepanjang lima puluh meter dan berdebu. warga sekitar sudah resah sejak kemarin,26.95
+HIST-0083,penerangan,Sedang,2,25,4.14,1,3,Lampu taman berkedip tidak stabil,Penerangan taman redup dan sering padam pada malam hari. mohon segera ditindaklanjuti,16.28
+HIST-0215,keamanan,Sedang,2,18,6.49,0,3,Keributan dan parkir liar menutup akses,Kendaraan parkir sembarangan di tikungan menghambat ambulans dan warga. akses jalan warga terganggu cukup lama,10.89
+HIST-0216,infrastruktur,Darurat,4,18,5.72,0,2,Jembatan penyeberangan berkarat dan goyang,Besi pegangan jembatan mulai keropos dan lantai berlubang perlu perbaikan. rawan bahaya bagi anak-anak dan lansia,21.98
+HIST-0232,sampah,Sedang,2,16,13.75,0,1,Pembuangan limbah rumah tangga sembarangan,Warga membuang sampah sembarangan di lahan kosong dekat pasar. akses jalan warga terganggu cukup lama,15.35
+HIST-0082,sampah,Sedang,2,15,5.7,0,2,Pembuangan limbah rumah tangga sembarangan,Warga membuang sampah sembarangan di lahan kosong dekat pasar. tolong petugas dinas terkait cek lapangan,10.47
+HIST-0148,penerangan,Darurat,4,25,3.44,0,1,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. kondisi makin parah saat sore hari,11.97
+HIST-0188,penerangan,Rendah,1,15,3.52,0,1,Lampu taman berkedip tidak stabil,Penerangan taman redup dan sering padam pada malam hari. rawan bahaya bagi anak-anak dan lansia,11.48
+HIST-0207,sampah,Tinggi,3,11,10.26,0,1,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. lokasi dekat sekolah dan permukiman,11.28
+HIST-0075,keamanan,Rendah,1,14,17.94,0,2,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. akses jalan warga terganggu cukup lama,14.62
+HIST-0129,drainase,Tinggi,3,15,11.76,1,2,Tanggul sungai kecil retak rembes,Dinding penahan air drainase mulai retak saat debit air naik. tolong petugas dinas terkait cek lapangan,17.36
+HIST-0036,infrastruktur,Sedang,2,3,11.6,0,1,Aspal mengelupas di jalur utama,Lapisan aspal rusak sepanjang lima puluh meter dan berdebu. kondisi makin parah saat sore hari,20.08
+HIST-0015,keamanan,Tinggi,3,21,9.38,1,2,Cermin cembung tikungan jalan pecah,Kaca pengawas persimpangan retak tidak terlihat dari arah berlawanan. lokasi dekat sekolah dan permukiman,15.27
+HIST-0199,drainase,Sedang,2,6,8.19,0,1,Selokan dangkal berbau tidak sedap,Aliran air got terhenti dan menimbulkan genangan hitam di depan ruko. kondisi makin parah saat sore hari,10.5
+HIST-0194,drainase,Tinggi,3,4,9.57,0,1,Penutup gorong-gorong hilang dan jebol,Lubang drainase terbuka lebar tanpa penutup besi membahayakan pejalan kaki. sudah dilaporkan sebelumnya ke RT,8.74
+HIST-0056,infrastruktur,Darurat,4,3,12.99,1,2,Jembatan penyeberangan berkarat dan goyang,Besi pegangan jembatan mulai keropos dan lantai berlubang perlu perbaikan. rawan bahaya bagi anak-anak dan lansia,19.32
+HIST-0139,drainase,Tinggi,3,1,2.11,0,2,Penutup gorong-gorong hilang dan jebol,Lubang drainase terbuka lebar tanpa penutup besi membahayakan pejalan kaki. sudah dilaporkan sebelumnya ke RT,4.62
+HIST-0060,keamanan,Rendah,1,16,1.01,0,3,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. tolong petugas dinas terkait cek lapangan,9.2
+HIST-0113,penerangan,Darurat,4,24,13.93,0,1,Kabel tiang listrik menjuntai rendah,Kabel lampu jalan terkelupas hampir menyentuh tanah sangat berbahaya. tolong petugas dinas terkait cek lapangan,14.43
+HIST-0103,penerangan,Darurat,4,9,6.42,0,3,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. warga sekitar sudah resah sejak kemarin,6.6
+HIST-0012,sampah,Darurat,4,20,1.61,0,2,Tumpukan sampah liar di pinggir jalan,Sampah rumah tangga menumpuk bau busuk dan mengundang lalat di tepi jalan. lokasi dekat sekolah dan permukiman,10.89
+HIST-0190,keamanan,Tinggi,3,4,17.74,0,1,Bangunan liar menutup jarak pandang persimpangan,Lapak liar di sudut jalan membuat titik buta rawan tabrakan. warga sekitar sudah resah sejak kemarin,6.91
+HIST-0063,penerangan,Sedang,2,25,17.15,0,1,Lampu taman berkedip tidak stabil,Penerangan taman redup dan sering padam pada malam hari. akses jalan warga terganggu cukup lama,17.48
+HIST-0013,penerangan,Rendah,1,1,12.4,1,3,Lampu jalan redup tertutup dahan,Cahaya lampu penerangan terhalang ranting pohon rimbun. kondisi makin parah saat sore hari,8.6
+HIST-0181,infrastruktur,Darurat,4,17,5.17,1,2,Jembatan penyeberangan berkarat dan goyang,Besi pegangan jembatan mulai keropos dan lantai berlubang perlu perbaikan. warga sekitar sudah resah sejak kemarin,25.68
+HIST-0173,penerangan,Darurat,4,20,9.88,0,3,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. lokasi dekat sekolah dan permukiman,12.08
+HIST-0154,drainase,Darurat,4,24,16.18,0,3,Tanggul sungai kecil retak rembes,Dinding penahan air drainase mulai retak saat debit air naik. sudah dilaporkan sebelumnya ke RT,18.23
+HIST-0115,keamanan,Tinggi,3,17,9.28,1,1,Pagar pengaman sekolah rusak,Pagar besi pembatas jalan di depan sekolah patah membahayakan siswa. sudah dilaporkan sebelumnya ke RT,13.52
+HIST-0230,keamanan,Tinggi,3,6,7.59,0,3,Pagar pengaman sekolah rusak,Pagar besi pembatas jalan di depan sekolah patah membahayakan siswa. tolong petugas dinas terkait cek lapangan,5.45
+HIST-0153,penerangan,Sedang,2,2,6.95,0,3,Lampu taman berkedip tidak stabil,Penerangan taman redup dan sering padam pada malam hari. lokasi dekat sekolah dan permukiman,5.7
+HIST-0026,infrastruktur,Sedang,2,13,16.29,1,1,Trotoar retak dan paving lepas,Paving blok trotoar pecah berantakan membuat pejalan kaki tersandung. warga sekitar sudah resah sejak kemarin,28.15
+HIST-0018,penerangan,Darurat,4,6,5.14,0,2,Kabel tiang listrik menjuntai rendah,Kabel lampu jalan terkelupas hampir menyentuh tanah sangat berbahaya. warga sekitar sudah resah sejak kemarin,4.2
+HIST-0053,penerangan,Tinggi,3,23,9.56,1,1,Lampu penerangan jalan umum mati total,Sepanjang jalan gelap gulita saat malam hari rawan kecelakaan dan kejahatan. sudah dilaporkan sebelumnya ke RT,16.79
+HIST-0062,sampah,Darurat,4,2,5.05,0,2,Bangkai dan sampah organik membusuk,Bau menyengat mengganggu warga sekitar dan sekolah dasar. sudah dilaporkan sebelumnya ke RT,3.93
+HIST-0005,keamanan,Rendah,1,18,5.63,0,2,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. lokasi dekat sekolah dan permukiman,11.08
+HIST-0197,sampah,Sedang,2,1,1.92,0,3,Pembuangan limbah rumah tangga sembarangan,Warga membuang sampah sembarangan di lahan kosong dekat pasar. akses jalan warga terganggu cukup lama,3.77
+HIST-0158,penerangan,Tinggi,3,22,17.38,0,1,Panel box PJU terbuka tanpa kunci,Kotak panel listrik lampu jalan terbuka saat hujan rawan korsleting. sudah dilaporkan sebelumnya ke RT,17.04
+HIST-0108,penerangan,Darurat,4,8,8.57,1,2,Tiang lampu jalan miring hampir roboh,Tiang PJU penyok dan miring berisiko menimpa pengguna jalan. tolong petugas dinas terkait cek lapangan,9.35
+HIST-0170,keamanan,Tinggi,3,16,12.68,1,3,Rambu lalu lintas tertutup dan rusak,Papan rambu dilarang parkir roboh sehingga pengendara sering melanggar. akses jalan warga terganggu cukup lama,14.62
+HIST-0208,penerangan,Rendah,1,16,9.59,1,3,Lampu jalan redup tertutup dahan,Cahaya lampu penerangan terhalang ranting pohon rimbun. mohon segera ditindaklanjuti dekat area sampah,15.38
+HIST-0009,drainase,Darurat,4,13,5.19,1,3,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. tolong petugas dinas terkait cek lapangan,13.12
+HIST-0029,drainase,Darurat,4,3,10.91,0,1,Tanggul sungai kecil retak rembes,Dinding penahan air drainase mulai retak saat debit air naik. warga sekitar sudah resah sejak kemarin dekat area infrastruktur,7.0
+HIST-0196,infrastruktur,Sedang,2,19,16.98,1,3,Jalan kampung retak ringan,Permukaan jalan paving bergelombang sedikit di depan balai warga. kondisi makin parah saat sore hari,30.8
+HIST-0186,infrastruktur,Tinggi,3,21,5.38,0,1,Pembatas jalan roboh tertabrak,Separator beton di tengah jalan miring menghalangi lalu lintas. warga sekitar sudah resah sejak kemarin,26.83
+HIST-0225,keamanan,Tinggi,3,11,5.48,0,3,Pagar pengaman sekolah rusak,Pagar besi pembatas jalan di depan sekolah patah membahayakan siswa. mohon segera ditindaklanjuti dekat area infrastruktur,5.4
+HIST-0049,drainase,Tinggi,3,20,11.96,0,2,Genangan air setinggi betis setelah hujan,Air hujan tidak mengalir lancar ke sungai akibat sedimentasi parit. kondisi makin parah saat sore hari,16.85
+HIST-0071,infrastruktur,Tinggi,3,3,5.38,0,2,Pembatas jalan roboh tertabrak,Separator beton di tengah jalan miring menghalangi lalu lintas. kondisi makin parah saat sore hari,16.17
+HIST-0040,keamanan,Rendah,1,8,15.63,0,1,Pos keamanan lingkungan butuh perbaikan,Atap pos ronda bocor dan lampu pos padam saat malam. sudah dilaporkan sebelumnya ke RT,10.84
+HIST-0089,drainase,Darurat,4,19,10.77,1,3,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. tolong petugas dinas terkait cek lapangan,17.73
+HIST-0118,penerangan,Tinggi,3,12,2.4,1,1,Panel box PJU terbuka tanpa kunci,Kotak panel listrik lampu jalan terbuka saat hujan rawan korsleting. kondisi makin parah saat sore hari,8.71
+HIST-0064,drainase,Rendah,1,25,1.04,1,1,Saluran air mampet menyebabkan banjir,Got tersumbat lumpur dan sampah sehingga air meluap menggenangi jalan. akses jalan warga terganggu cukup lama,19.69

@@ -10,20 +10,20 @@
     "algorithm": "Multiple Linear Regression (Ridge-Regularized OLS)",
     "target": "actual_duration_hours",
     "coefficients": {
-      "intercept": 14.6876,
-      "cat_infrastruktur": 7.5243,
-      "cat_sampah": -5.1672,
-      "cat_penerangan": -1.9969,
-      "cat_drainase": 3.0406,
-      "priority_num": -1.9396,
-      "workload": 1.1479,
-      "distance_km": 0.9994,
-      "is_weekend": 5.5998
+      "intercept": 2.8427,
+      "cat_infrastruktur": 13.3289,
+      "cat_sampah": 1.4413,
+      "cat_penerangan": -0.0083,
+      "cat_drainase": 3.1691,
+      "priority_num": -0.745,
+      "workload": 0.4495,
+      "distance_km": 0.3669,
+      "is_weekend": 1.8354
     },
     "metrics": {
-      "mae_hours": 2.03,
-      "rmse_hours": 2.584,
-      "r2_score": 0.9591
+      "mae_hours": 0.701,
+      "rmse_hours": 0.894,
+      "r2_score": 0.9807
     }
   },
   "classification_model": {

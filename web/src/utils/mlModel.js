@@ -100,8 +100,8 @@ export function predictResolutionHours({
     c.distance_km * clampedDistanceKm +
     c.is_weekend * isWeekend;
 
-  const estimatedHours = Math.round(Math.max(4, Math.min(72, raw)) * 10) / 10;
-  const roundedHours = Math.round(estimatedHours);
+  const estimatedHours = Math.round(Math.max(1, Math.min(48, raw)) * 10) / 10;
+  const roundedHours = Math.max(1, Math.round(estimatedHours));
   const displayText = `~${roundedHours} jam`;
 
   return {
