@@ -2,6 +2,8 @@
 
 **Pengembang:** Hendricko Muhammad Zuhair Khairansyah (NIM: `25523104`)  
 **Mata Kuliah:** Fundamen Sains Data — Proyek Besar Tahap Implementasi  
+**Aplikasi Web (Live):** [https://silapor-warga.netlify.app](https://silapor-warga.netlify.app)  
+**Aplikasi Mobile (APK):** [Download SiLaporWarga-v1.0-release.apk (Google Drive)](https://drive.google.com/file/d/1GjqQzHvLMWFgLjnl4-XI39E-IYdwqOQT/view?usp=sharing)  
 
 ---
 
