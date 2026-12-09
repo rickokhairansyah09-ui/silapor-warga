@@ -551,7 +551,7 @@ export default function ReportForm({
             {aiResult && (
               <div className="p-3 rounded-lg bg-white border border-indigo-200 text-xs space-y-1.5">
                 <div className="flex items-center justify-between">
-                  <span className="font-bold text-indigo-900 text-[11px]">{aiResult.source}</span>
+                  <span className="font-bold text-indigo-900 text-[11px]">Hasil Analisis AI</span>
                   <button
                     type="button"
                     onClick={handleApplyGeminiSuggestion}

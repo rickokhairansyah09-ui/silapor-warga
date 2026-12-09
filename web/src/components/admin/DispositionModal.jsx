@@ -150,7 +150,7 @@ export default function DispositionModal({ report, allReports = [], onClose, onC
             {aiError && <p className="text-[11px] text-amber-800 bg-amber-50 p-2 rounded border border-amber-200">{aiError}</p>}
             {aiBrief && (
               <div className="p-2.5 bg-white rounded-lg border border-indigo-200 text-[11px] space-y-1">
-                <p className="font-bold text-indigo-900">{aiBrief.source}</p>
+                <p className="font-bold text-indigo-900">Ringkasan AI</p>
                 <p className="text-slate-700">{aiBrief.executiveSummary}</p>
               </div>
             )}
