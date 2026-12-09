@@ -7,7 +7,7 @@ import {
   classifyComplaintText,
   findDuplicateReports,
   validateAntiSpam,
-  calculateDistanceMeters,
+  estimateLocalDinasDistanceKm,
 } from '../../utils/mlModel';
 import { analyzeReportWithGemini, isGeminiConfigured } from '../../utils/aiService';
 import { 
@@ -106,17 +106,14 @@ export default function ReportForm({
 
   // ML #2: Live Multiple Linear Regression prediction (Resolution Duration)
   const mlPrediction = useMemo(() => {
-    const activeWorkload = existingReports.filter(
-      (r) => r.status === 'didisposisi' || r.status === 'diproses'
+    const categoryWorkload = existingReports.filter(
+      (r) => r.category === category && (r.status === 'didisposisi' || r.status === 'diproses')
     ).length;
-    const distanceKm = Math.max(
-      0.8,
-      Math.round((calculateDistanceMeters(coords.lat, coords.lng, -6.2088, 106.8456) / 1000) * 10) / 10
-    );
+    const distanceKm = estimateLocalDinasDistanceKm(coords.lat, coords.lng);
     return predictResolutionHours({
       category,
       priority: aiResult?.suggestedPriority || mlClassification?.suggestedPriority || 'Sedang',
-      workload: activeWorkload || 4,
+      workload: categoryWorkload > 0 ? categoryWorkload : 3,
       distanceKm,
     });
   }, [category, coords, existingReports, aiResult, mlClassification]);

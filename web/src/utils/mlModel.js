@@ -36,6 +36,39 @@ export function getMLModelSummary() {
   };
 }
 
+// Pangkalan / Kantor Dinas Daerah referensi (agar jarak dihitung ke dinas kota terdekat, bukan selalu Jakarta)
+const REGIONAL_DINAS_HUBS = [
+  { name: 'Jakarta Pusat', lat: -6.1865, lng: 106.8341 },
+  { name: 'Yogyakarta', lat: -7.7956, lng: 110.3695 },
+  { name: 'Kudus', lat: -6.8048, lng: 110.8405 },
+  { name: 'Semarang', lat: -6.9932, lng: 110.4203 },
+  { name: 'Surakarta / Solo', lat: -7.5755, lng: 110.8243 },
+  { name: 'Bandung', lat: -6.9175, lng: 107.6191 },
+  { name: 'Surabaya', lat: -7.2575, lng: 112.7521 },
+  { name: 'Malang', lat: -7.9666, lng: 112.6326 },
+  { name: 'Denpasar', lat: -8.6705, lng: 115.2126 },
+  { name: 'Medan', lat: 3.5952, lng: 98.6722 },
+  { name: 'Makassar', lat: -5.1477, lng: 119.4327 },
+];
+
+/**
+ * Estimate realistic local distance (km) to the nearest municipal dinas office,
+ * clamped to the ML training domain [0.8, 15.0] km to prevent cross-city extrapolation.
+ */
+export function estimateLocalDinasDistanceKm(lat, lng) {
+  let minKm = Infinity;
+  for (const hub of REGIONAL_DINAS_HUBS) {
+    const km = calculateDistanceMeters(lat, lng, hub.lat, hub.lng) / 1000;
+    if (km < minKm) minKm = km;
+  }
+  // If outside listed city hubs, assume typical regional district office distance (~3.5 - 8.5 km)
+  if (minKm > 20) {
+    const localVariation = ((Math.abs(lat * 100) + Math.abs(lng * 100)) % 5) + 2.5;
+    return Math.round(localVariation * 10) / 10;
+  }
+  return Math.round(Math.max(0.8, Math.min(15.0, minKm)) * 10) / 10;
+}
+
 /**
  * Predict resolution duration (hours) using trained Multiple Linear Regression weights.
  */
@@ -52,6 +85,10 @@ export function predictResolutionHours({
   const day = Number.isNaN(dt.getTime()) ? 1 : dt.getDay();
   const isWeekend = day === 0 || day === 6 ? 1 : 0;
 
+  // Clamp features to the trained dataset domain to avoid unrealistic extrapolation
+  const clampedWorkload = Math.max(0, Math.min(25, Number(workload) || 0));
+  const clampedDistanceKm = Math.max(0.5, Math.min(18.0, Number(distanceKm) || 3.5));
+
   let raw =
     c.intercept +
     (category === 'infrastruktur' ? c.cat_infrastruktur : 0) +
@@ -59,11 +96,11 @@ export function predictResolutionHours({
     (category === 'penerangan' ? c.cat_penerangan : 0) +
     (category === 'drainase' ? c.cat_drainase : 0) +
     c.priority_num * prioNum +
-    c.workload * Math.max(0, Number(workload) || 0) +
-    c.distance_km * Math.max(0.2, Number(distanceKm) || 3.5) +
+    c.workload * clampedWorkload +
+    c.distance_km * clampedDistanceKm +
     c.is_weekend * isWeekend;
 
-  const estimatedHours = Math.round(Math.max(2, raw) * 10) / 10;
+  const estimatedHours = Math.round(Math.max(4, Math.min(72, raw)) * 10) / 10;
   const roundedHours = Math.round(estimatedHours);
 
   let displayText = `~${roundedHours} jam`;
@@ -83,8 +120,8 @@ export function predictResolutionHours({
     featuresUsed: {
       category,
       priorityNum: prioNum,
-      workload,
-      distanceKm,
+      workload: clampedWorkload,
+      distanceKm: clampedDistanceKm,
       isWeekend: Boolean(isWeekend),
     },
   };
